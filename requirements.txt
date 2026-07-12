@@ -1,0 +1,21 @@
+# DSM020 XRP exploratory data analysis
+# Recommended interpreter: Python 3.13.x
+# Versions are pinned to make the notebook environment repeatable.
+
+jupyterlab==4.5.3
+ipykernel==7.2.0
+
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+scipy==1.17.0
+
+requests==2.32.5
+beautifulsoup4==4.14.3
+lxml==6.1.1
+python-dotenv==1.2.2
+tqdm==4.67.3
+
+googlenewsdecoder==0.1.7
+vaderSentiment==3.3.2
+wordcloud==1.9.6

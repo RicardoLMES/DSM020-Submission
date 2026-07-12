@@ -1,0 +1,4 @@
+hypothesis,test,sample_used,test_statistic,p_value,decision_at_5_percent,interpretation
+H1,Mann–Whitney U,8 high-volume event days vs 351 non-event days,2539.0,9.025084127460658e-06,Reject H0,Assesses whether absolute XRP returns are unusually large on the market event days selected by the volume-spike rule.
+H2,Spearman rank correlation,359 daily market observations,0.4169934589668176,1.5540682549353377e-16,Reject H0,Tests whether larger volume spikes tend to coincide with larger absolute price movements.
+H3,Chi-square test of independence,401 successful scraped articles,5.1351127250073985,0.27371291061187597,Do not reject H0,"Tests whether the distribution of positive, neutral, and negative articles changes before/during/after event days."

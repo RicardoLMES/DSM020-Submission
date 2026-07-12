@@ -1,0 +1,4393 @@
+{
+  "ledger": {
+    "account_hash": "E841285E91C1089B4507BC172A066011F70176D0DC45B4B4610793917631FEDA",
+    "close_flags": 0,
+    "close_time": 823679971,
+    "close_time_human": "2026-Feb-06 07:59:31.000000000 UTC",
+    "close_time_iso": "2026-02-06T07:59:31Z",
+    "close_time_resolution": 10,
+    "closed": true,
+    "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+    "ledger_index": 102059970,
+    "parent_close_time": 823679970,
+    "parent_hash": "55DE5D0138486015C9C99454915C7C112CE7DEB6EE97ECFA2399D9C2ED7D8A8A",
+    "total_coins": "99985714437871689",
+    "transaction_hash": "CD12F642778044CED1074B576208E4B0A12E39AE2A94C4ED44FBFC275CFC1065",
+    "transactions": [
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "073BFFD2BF5261302009DAD2DE598137191C647844442F90A7CA448E6F0E2EDD",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "r4J7aUk7gYLEUXurdeNXiaK3hC9VDGNBVC",
+                  "Balance": "209974568",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 95726093
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "95E0BAC56FD4D2A0E1C3FD63ACA0AF1629582B8E4946B2FD567B7DD8E55C8E02",
+                "PreviousFields": {
+                  "Balance": "209975537",
+                  "Sequence": 95726092
+                },
+                "PreviousTxnID": "405D33DE1345B39697D74CEE3A0F3134B77E9D849A32CAF101DCB597289ED9DE",
+                "PreviousTxnLgrSeq": 102059954
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rTLdxcBkCUeNR1rJc7KVz3uqchfR73hpF",
+                  "Balance": "1135896797",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 95183674
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "FFEAF9C79E8C81C1F1C2F4EC8237592DFE258D8B020C9E61E52C2D2C6A73E968",
+                "PreviousFields": {
+                  "Balance": "1135895838"
+                },
+                "PreviousTxnID": "7F8A128ED6F458F688698477E7C889E749A6B073693CC3D2C0B514D79572129D",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            }
+          ],
+          "TransactionIndex": 10,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "959"
+        },
+        "tx_json": {
+          "Account": "r4J7aUk7gYLEUXurdeNXiaK3hC9VDGNBVC",
+          "DeliverMax": "959",
+          "Destination": "rTLdxcBkCUeNR1rJc7KVz3uqchfR73hpF",
+          "Fee": "10",
+          "LastLedgerSequence": 102059972,
+          "Sequence": 95726092,
+          "SigningPubKey": "ED911A76A2D645639598EC28AFA2802F3BE6BA4F9AFBF45DF146A0BAC891F3EE4C",
+          "TransactionType": "Payment",
+          "TxnSignature": "65E7CCCA02184E17A59FA5EB0D022C7173DEBA3A03F1679959CDADA33D85D189436B9B12CFEE756B22698E10281E2161B1FE94F793B13CBEAF75E3618C799F06"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "1415D11ACD5159FCAA29B1147444D35D899A94EA5AA1C2FAB802127A278125E2",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rBhx9s3DpLJx2b3QzPDDbR1FqASNXjXGV4",
+                  "Balance": "4263332",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 97706191
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "25223A2F3863AB2AE54B2A9F4175BBEDCAD94F02745BC5F51E52A910E9913AD3",
+                "PreviousFields": {
+                  "Balance": "4263331"
+                },
+                "PreviousTxnID": "E53BB08BEA7EA7BDD95E72AD09C0406BCCD4C6BDA12A103B36D15D1DE2E5C0CC",
+                "PreviousTxnLgrSeq": 102059965
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rNzocJ9L3AV9XFnEGJejBFqR6Vw56F7rY",
+                  "Balance": "8698940",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 98319350
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "5CB92241D4A011E3E81EB6E94473D7FCBA7FF9350D3D35E740CF52D99CFBD3F5",
+                "PreviousFields": {
+                  "Balance": "8698952",
+                  "Sequence": 98319349
+                },
+                "PreviousTxnID": "4B0C2C1F2E53E7E634D1BEB10FABD2E7395B5B46A50C179AABEAB4BE40917459",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 28,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rNzocJ9L3AV9XFnEGJejBFqR6Vw56F7rY",
+          "DeliverMax": "1",
+          "Destination": "rBhx9s3DpLJx2b3QzPDDbR1FqASNXjXGV4",
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 98319349,
+          "SigningPubKey": "EDB6AAE005697BE608A1543FC52933C52CD640B01D94A7876B9537057E1B1DA679",
+          "TransactionType": "Payment",
+          "TxnSignature": "A24233A5D9778817C258111FA2548616052583B404648291A7224A6047135E1E5D603A965BE1AFB57391C8CBDA380A075F7A1D9C486EB742B28C126CE3E11204"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "17ECA7C8911866A3E1F463E95C23CE1265B8080CE8E85A6312A57B8DECED12BC",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rGBpbVC11etyeGpJCAPrfS1of7SrEM2Q2c",
+                  "Balance": "676368794",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 97738672
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "605D83E0C821373201428CA41691FFA2DD22ED9159574C71A96D14710401E58D",
+                "PreviousFields": {
+                  "Balance": "676368806",
+                  "Sequence": 97738671
+                },
+                "PreviousTxnID": "ADDDB0518550765B02DA2BB2005682212887D130F9C69F1E3AC116A3C0E33DB7",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rGaGgugcxBQQD5vW7kaEuSB9L56fG2Twem",
+                  "Balance": "6320062",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 95804818
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "CD37A04C13200E9A5534F3E85C83A80BA97C15E4AD4F03E425C254345FA2AB59",
+                "PreviousFields": {
+                  "Balance": "6320061"
+                },
+                "PreviousTxnID": "ADDDB0518550765B02DA2BB2005682212887D130F9C69F1E3AC116A3C0E33DB7",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 14,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rGBpbVC11etyeGpJCAPrfS1of7SrEM2Q2c",
+          "DeliverMax": "1",
+          "Destination": "rGaGgugcxBQQD5vW7kaEuSB9L56fG2Twem",
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 97738671,
+          "SigningPubKey": "EDC9744D12A30F4EEEC8B9D3A608EDC08C7D855A8EB484DDC943C371B39791F05D",
+          "TransactionType": "Payment",
+          "TxnSignature": "44582825D1D53D9735BE2494AA68147E37BDBF2D775CB8ABD2746E04DBFDCFF76AB59FD1FD9E4302614AEBF12CEB452FB41839FE2E82DB4FD376A589BF3AFE08"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "26CA62FFBEB3A66B1CFBADF7A3D9436202D45AE6C42A59EBD8B32DAEADD8568B",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "318704.3563267"
+                  },
+                  "Flags": 1114112,
+                  "HighLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+                    "value": "0"
+                  },
+                  "HighNode": "19",
+                  "LowLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                    "value": "9999999999999999"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "08E8AE618CEA518CE7760170A12BDCADDE5047B19404B8C401D2F9098F880F01",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "0"
+                  }
+                },
+                "PreviousTxnID": "DA0096EA0DCBCE3240DA02B3B1E49F3460E4BF30BD31BB3408449CBCD7B817CE",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "AMMID": "337D3A4299D5B5987BC88A1379555B2063AD22710548E9AD9E117908686A4B14",
+                  "Account": "rExMKbscGgHe7uxhGM5phwv7wocM2TeFiw",
+                  "Balance": "312056365",
+                  "Flags": 26214400,
+                  "OwnerCount": 1,
+                  "Sequence": 93922904
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "81AA99EC587649019181DE23028AA03DBA862904CB8F65BA875C5DDFCF60B4D4",
+                "PreviousFields": {
+                  "Balance": "311869486"
+                },
+                "PreviousTxnID": "DA0096EA0DCBCE3240DA02B3B1E49F3460E4BF30BD31BB3408449CBCD7B817CE",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "531863739.6049458"
+                  },
+                  "Flags": 16842752,
+                  "HighLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+                    "value": "0"
+                  },
+                  "HighNode": "18",
+                  "LowLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rExMKbscGgHe7uxhGM5phwv7wocM2TeFiw",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "CA8DA26170AD86AEC75B3F840DEA4F6A59E846229D948B674DF9759884554AD4",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "532182443.9612725"
+                  }
+                },
+                "PreviousTxnID": "DA0096EA0DCBCE3240DA02B3B1E49F3460E4BF30BD31BB3408449CBCD7B817CE",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                  "Balance": "1299988",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102079572
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "D1FAC5A9C2D5CFBF03D654A102D9A337CD4A6E2C859220E0E44CEFFEEA49E63E",
+                "PreviousFields": {
+                  "Balance": "1486882",
+                  "Sequence": 102079571
+                },
+                "PreviousTxnID": "74895CE85AA77A528E869D22329A4A7F53F2797F35FEA127CD1DDFB00919ADC7",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "DeliveredAmount": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "318704.3563267"
+          },
+          "TransactionIndex": 5,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "318704.3563267"
+          }
+        },
+        "tx_json": {
+          "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "DeliverMax": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "9999999999999999"
+          },
+          "Destination": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "Fee": "15",
+          "Flags": 131072,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "486F72697A6F6E20566F6C756D6520426F6F73746572"
+              }
+            }
+          ],
+          "SendMax": "186879",
+          "Sequence": 102079571,
+          "SigningPubKey": "03549D03004AC7E87B1990B5A0A920EA095322949AE95FF5277EC2C20EA2EE43F8",
+          "SourceTag": 222,
+          "TransactionType": "Payment",
+          "TxnSignature": "304402206F4EA2882B6F48AED26EE53B66262CBB8B247DAA5B6E96ED2537B9D87D8A64FB02205C1B97BE45FF1C13D49E3B4BE67AE6001BEB63C5B259C5CBFDDBE4DAD3BDF39F"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "2B86A3438C2D28DCEEBE714E94FE043BEA2DEF54EBA1A097C4521D6BCA4881B9",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "0",
+                  "Owner": "rUqqN1KKvLSknssUXrLX48vtnNdpvaqsZ7",
+                  "RootIndex": "1BBEACDDD4D74F0AC4548C926F22916D6B00C59C24FFC036D6D66F0456A3A947"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "1BBEACDDD4D74F0AC4548C926F22916D6B00C59C24FFC036D6D66F0456A3A947",
+                "PreviousTxnID": "75ACDCB6EC09F8162A2539BC51B8F79AE05617D17690AF1D8288D058C993E771",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rUqqN1KKvLSknssUXrLX48vtnNdpvaqsZ7",
+                  "BookDirectory": "49789A0B460DC77A2CED9349C432AEA97352345BA3C7313A5A04016DBB3B4602",
+                  "BookNode": "0",
+                  "Flags": 0,
+                  "OwnerNode": "0",
+                  "PreviousTxnID": "75ACDCB6EC09F8162A2539BC51B8F79AE05617D17690AF1D8288D058C993E771",
+                  "PreviousTxnLgrSeq": 102059969,
+                  "Sequence": 37219013,
+                  "TakerGets": {
+                    "currency": "CNY",
+                    "issuer": "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y",
+                    "value": "886941"
+                  },
+                  "TakerPays": "100000000000"
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "35FDE2333541E1A76015D2D899CE53FC76C50FB45DEC361F25D0847D5584DC8F"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rUqqN1KKvLSknssUXrLX48vtnNdpvaqsZ7",
+                  "Balance": "100645099",
+                  "Flags": 0,
+                  "OwnerCount": 2,
+                  "Sequence": 37219015
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "47AA01718D2EEC8C55C99463B8BA8BC4E1EDD346737FE9AC9A715B10653E7326",
+                "PreviousFields": {
+                  "Balance": "100645109",
+                  "Sequence": 37219014
+                },
+                "PreviousTxnID": "75ACDCB6EC09F8162A2539BC51B8F79AE05617D17690AF1D8288D058C993E771",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "49789A0B460DC77A2CED9349C432AEA97352345BA3C7313A5A0401084090D51F",
+                "NewFields": {
+                  "ExchangeRate": "5a0401084090d51f",
+                  "RootIndex": "49789A0B460DC77A2CED9349C432AEA97352345BA3C7313A5A0401084090D51F",
+                  "TakerGetsCurrency": "000000000000000000000000434E590000000000",
+                  "TakerGetsIssuer": "CED6E99370D5C00EF4EBF72567DA99F5661BFB3A"
+                }
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "5a04016dbb3b4602",
+                  "Flags": 0,
+                  "PreviousTxnID": "75ACDCB6EC09F8162A2539BC51B8F79AE05617D17690AF1D8288D058C993E771",
+                  "PreviousTxnLgrSeq": 102059969,
+                  "RootIndex": "49789A0B460DC77A2CED9349C432AEA97352345BA3C7313A5A04016DBB3B4602",
+                  "TakerGetsCurrency": "000000000000000000000000434E590000000000",
+                  "TakerGetsIssuer": "CED6E99370D5C00EF4EBF72567DA99F5661BFB3A",
+                  "TakerPaysCurrency": "0000000000000000000000000000000000000000",
+                  "TakerPaysIssuer": "0000000000000000000000000000000000000000"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "49789A0B460DC77A2CED9349C432AEA97352345BA3C7313A5A04016DBB3B4602"
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "C507E4749A65A7FB727C31DEF4E9123AD3152B8FE1635588FD730C87DA471638",
+                "NewFields": {
+                  "Account": "rUqqN1KKvLSknssUXrLX48vtnNdpvaqsZ7",
+                  "BookDirectory": "49789A0B460DC77A2CED9349C432AEA97352345BA3C7313A5A0401084090D51F",
+                  "Sequence": 37219014,
+                  "TakerGets": {
+                    "currency": "CNY",
+                    "issuer": "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y",
+                    "value": "887284"
+                  },
+                  "TakerPays": "100000000000"
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 13,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rUqqN1KKvLSknssUXrLX48vtnNdpvaqsZ7",
+          "Fee": "10",
+          "Flags": 0,
+          "LastLedgerSequence": 102059973,
+          "OfferSequence": 37219013,
+          "Sequence": 37219014,
+          "SigningPubKey": "022E70597C73E359D20C5939F9A9009B42D51DAD22E633762832E44336B95D177C",
+          "TakerGets": {
+            "currency": "CNY",
+            "issuer": "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y",
+            "value": "887284"
+          },
+          "TakerPays": "100000000000",
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "304402205A38249E4E2F7C17303085A2BDE280DDCFF9B142960784737CF1C40C8D9F6A68022064942C1111A5C717B519F11DC3D237A53CF36EEEA1A017B04A2069301CDF24FE"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "2FC9FAAF2A14770D65F8A5B04107BAE5FE542BAC2D0B15EDB59D0E63A3504F05",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rneMKXXdKMD1R9WZ4Yqv1bfst6bjpaD5tP",
+                  "Balance": "186221676575",
+                  "Flags": 131072,
+                  "OwnerCount": 0,
+                  "Sequence": 196156
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "0C8EDD731C2CCBB93B1B87E4E2C7D3B26300B32EAA9D787FE8C5DA581DBE4E50",
+                "PreviousFields": {
+                  "Balance": "183221676574"
+                },
+                "PreviousTxnID": "D0B76C72A13C45CEC4A3DDC989608CE2A80B56A4AC7898FB456E0E23A3151330",
+                "PreviousTxnLgrSeq": 102059967
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rGdHd9Re5KPsM2SukJ9wsoXwmkt5n2vHP1",
+                  "Balance": "12223001",
+                  "Flags": 131072,
+                  "OwnerCount": 0,
+                  "Sequence": 67873
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "DC08FBB10BB9DC7ECCFDED94DA2C5EDCC73E027F6E0639E2C714531A382BB9B9",
+                "PreviousFields": {
+                  "Balance": "3012224002",
+                  "Sequence": 67872
+                },
+                "PreviousTxnID": "AB6158589B889C365726FE9FFBAF90C0DBC2EFB80435FD2A204038BCE6FBDDAA",
+                "PreviousTxnLgrSeq": 102059955
+              }
+            }
+          ],
+          "TransactionIndex": 19,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "3000000001"
+        },
+        "tx_json": {
+          "Account": "rGdHd9Re5KPsM2SukJ9wsoXwmkt5n2vHP1",
+          "DeliverMax": "3000000001",
+          "Destination": "rneMKXXdKMD1R9WZ4Yqv1bfst6bjpaD5tP",
+          "DestinationTag": 0,
+          "Fee": "1000",
+          "Flags": 2147483648,
+          "Sequence": 67872,
+          "SigningPubKey": "0318CA65EA7368FAFD12A2DABA37DE3F47FC774183466FCC5D55F90DCF09E33262",
+          "TransactionType": "Payment",
+          "TxnSignature": "30440220662F553FF61858353314A33DF6E94BDD3B7FAEE33CC3E290F19C29D696956DA202206CA166491E21B05A9F50309E9B61CD9A505816C04C67753A6CBC838BB945BDE0"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "32B51599D61B340C0D52501F93D7840072623BCCC777479F14CECBCBBCF8AD77",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "3658",
+                  "IndexPrevious": "3653",
+                  "Owner": "rHJe2nbtgFny5LDHjt9QMiHCtkfgdRNNjm",
+                  "RootIndex": "CCFA20AEE0E42691106690B7A62951B2ABB46A0715315463C139E13B034DF636"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "808DBDB326D87F3897BF1F6F1400BDCF5D649A12DF639D54FC9DFE15B4EA2925",
+                "PreviousTxnID": "0F47F4604A30F1863F1FEA584F0285E5322C27CFD8BFDA64ABEC46140ED9624C",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rHJe2nbtgFny5LDHjt9QMiHCtkfgdRNNjm",
+                  "Balance": "667976405",
+                  "Flags": 0,
+                  "OwnerCount": 74,
+                  "Sequence": 97443379,
+                  "TicketCount": 11
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "882F345EC94BFBC5F2E4B23A0F2951E1A749D3D7019EBD54FF31CDA63B02BB66",
+                "PreviousFields": {
+                  "Balance": "667976417",
+                  "OwnerCount": 75,
+                  "TicketCount": 12
+                },
+                "PreviousTxnID": "0F47F4604A30F1863F1FEA584F0285E5322C27CFD8BFDA64ABEC46140ED9624C",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rHJe2nbtgFny5LDHjt9QMiHCtkfgdRNNjm",
+                  "Flags": 0,
+                  "OwnerNode": "3657",
+                  "PreviousTxnID": "14BB5CAF290721A92FB4F402942B306F268FC265063B05A7383C60B78E612CB6",
+                  "PreviousTxnLgrSeq": 102059932,
+                  "TicketSequence": 97443354
+                },
+                "LedgerEntryType": "Ticket",
+                "LedgerIndex": "FB46D430043BC1CDB27A98D94C360C7B418BEDFE8F5414A72D61B5AC8C2F57F9"
+              }
+            }
+          ],
+          "TransactionIndex": 20,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rHJe2nbtgFny5LDHjt9QMiHCtkfgdRNNjm",
+          "Fee": "12",
+          "Flags": 0,
+          "LastLedgerSequence": 102059983,
+          "OfferSequence": 97443355,
+          "Sequence": 0,
+          "SigningPubKey": "EDB24CB3778F75BF32A7091A3AF4B569DC57F352DF1195DDAFEE6FB88656C4CB99",
+          "TicketSequence": 97443354,
+          "TransactionType": "OfferCancel",
+          "TxnSignature": "3B5FA270A2E2EF2747E254EFE905E7E3750746AA0C4A457A4D9D018C7724AE5BEA45081F625A75D632A3DD13F77C26B1C0B7011AAF83DC71F198D723F374C105"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "36CCAC277FCF5B81170E22919A989B5B6770010DFD8F34DE40481358333B0A75",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "0"
+                  },
+                  "Flags": 1114112,
+                  "HighLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+                    "value": "0"
+                  },
+                  "HighNode": "19",
+                  "LowLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                    "value": "9999999999999999"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "08E8AE618CEA518CE7760170A12BDCADDE5047B19404B8C401D2F9098F880F01",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "318874.7946282"
+                  }
+                },
+                "PreviousTxnID": "A35FCB6A928B9164E0C093645F74D37634EDAEDE64A92E9BEFD9099A796D5935",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "AMMID": "337D3A4299D5B5987BC88A1379555B2063AD22710548E9AD9E117908686A4B14",
+                  "Account": "rExMKbscGgHe7uxhGM5phwv7wocM2TeFiw",
+                  "Balance": "311869487",
+                  "Flags": 26214400,
+                  "OwnerCount": 1,
+                  "Sequence": 93922904
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "81AA99EC587649019181DE23028AA03DBA862904CB8F65BA875C5DDFCF60B4D4",
+                "PreviousFields": {
+                  "Balance": "312056465"
+                },
+                "PreviousTxnID": "A35FCB6A928B9164E0C093645F74D37634EDAEDE64A92E9BEFD9099A796D5935",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "532182443.9612725"
+                  },
+                  "Flags": 16842752,
+                  "HighLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+                    "value": "0"
+                  },
+                  "HighNode": "18",
+                  "LowLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rExMKbscGgHe7uxhGM5phwv7wocM2TeFiw",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "CA8DA26170AD86AEC75B3F840DEA4F6A59E846229D948B674DF9759884554AD4",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "531863569.1666443"
+                  }
+                },
+                "PreviousTxnID": "A35FCB6A928B9164E0C093645F74D37634EDAEDE64A92E9BEFD9099A796D5935",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                  "Balance": "1486826",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102079574
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "D1FAC5A9C2D5CFBF03D654A102D9A337CD4A6E2C859220E0E44CEFFEEA49E63E",
+                "PreviousFields": {
+                  "Balance": "1299868",
+                  "Sequence": 102079573
+                },
+                "PreviousTxnID": "A35FCB6A928B9164E0C093645F74D37634EDAEDE64A92E9BEFD9099A796D5935",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "DeliveredAmount": "186978",
+          "TransactionIndex": 7,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "186978"
+        },
+        "tx_json": {
+          "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "DeliverMax": "1000000000000",
+          "DeliverMin": "10",
+          "Destination": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "Fee": "20",
+          "Flags": 131072,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "486F72697A6F6E20566F6C756D6520426F6F73746572"
+              }
+            }
+          ],
+          "SendMax": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "9999999999999999"
+          },
+          "Sequence": 102079573,
+          "SigningPubKey": "03549D03004AC7E87B1990B5A0A920EA095322949AE95FF5277EC2C20EA2EE43F8",
+          "SourceTag": 222,
+          "TransactionType": "Payment",
+          "TxnSignature": "3045022100DBB352D13C7D36D0FC81B76823C806595EDF201E32B88E262CAE079CCF78B974022051EFA9774AF86D060467B9C5312DA8720A10D32F37E83F9EEFB2BC35A8485DB0"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "3CED713B681B94907BD7C492A755CF53883AE3D50C2739690E760625EC781D50",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                  "Balance": "2569599",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102742723
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "008355F6F31CCF0142BEA1897C0114EAEE4CA79453D26BDAF965BB725774EB92",
+                "PreviousFields": {
+                  "Balance": "2569611",
+                  "Sequence": 102742722
+                },
+                "PreviousTxnID": "66009AD30153FD0910C4534DAEED7BD7E400C4D0BAC8E908AEE3BAC3736C829A",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 39,
+          "TransactionResult": "tecPATH_PARTIAL"
+        },
+        "tx_json": {
+          "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+          "DeliverMax": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "235"
+          },
+          "Destination": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+          "Fee": "12",
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "3633363233393136"
+              }
+            },
+            {
+              "Memo": {
+                "MemoData": "363034383032353637"
+              }
+            }
+          ],
+          "Sequence": 102742722,
+          "SigningPubKey": "02D0767FF387937FDA2B661248F13BE0F149DDDB16864FECBE7C7C3F87EF750E49",
+          "SourceTag": 604802567,
+          "TransactionType": "Payment",
+          "TxnSignature": "3045022100A118F6C806EBF0BC5C90860D07AAD403620FED778C5226CCD4767ABA00B76200022047433DE657CE0D910E5D59EBD03EB63D2B186472AA077F3DC19DC95F655C5A95"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "48BB7273A2CEC6F53788E0F39E066836BE7D57ACEC5B409CDB71A743C02AB632",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rdGzD9oHEUJkiWxiuVA4UnB9f4kF7giQn",
+                  "Balance": "24466134",
+                  "Flags": 0,
+                  "OwnerCount": 14,
+                  "Sequence": 99338621,
+                  "TicketCount": 14
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "E032473A2D554A1D6A6DC452B9BC2FD91CDE4C87EDEC32B9ACDBA8C982358FFF",
+                "PreviousFields": {
+                  "Balance": "24466146",
+                  "Sequence": 99338620
+                },
+                "PreviousTxnID": "637F005CE5EF4C9F6C54BC28164BCB7DF7B797B7EAAE0674D3243F0BB2DBF4D5",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 26,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rdGzD9oHEUJkiWxiuVA4UnB9f4kF7giQn",
+          "Fee": "12",
+          "LastLedgerSequence": 102059972,
+          "Sequence": 99338620,
+          "SigningPubKey": "ED28B574C80166269F06BD223ACA6F0825825C670EE905056A3FBE2228AD40EBC6",
+          "TransactionType": "AccountSet",
+          "TxnSignature": "DBC9CEE843CFA371B18467EC2F3AF17D52585653978CB772EF983AD76D4E346E79C21AF92AAE2C669884B3D1649D7D645DE5A3A4C586687C05A84DF986A21507"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "4E618183F7393D75D196B75B5547468AAE2B405787BED965BFF3C2A31B73B2DF",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rJzpr3FMsGRtL4HjxnzAsKza3xGftbYumN",
+                  "Balance": "8560452",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 98015084
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "72207AD651F4B35B1BFC428FFF49D95EDF0E7EE73BECB7999E9B647B0A12CA67",
+                "PreviousFields": {
+                  "Balance": "8560464",
+                  "Sequence": 98015083
+                },
+                "PreviousTxnID": "6A8C0D332B375D65E512EC2C35B112313ACA5B4203987D71011E796A6174D753",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "r3Ss481oJzTkLydMLdVinFAuxdJ9VgHJzQ",
+                  "Balance": "17240370",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 96044991
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "E6DF9569809291244AA78C57088EE2681600A858ADFDF407AFF8BF612C4FC0B5",
+                "PreviousFields": {
+                  "Balance": "17240369"
+                },
+                "PreviousTxnID": "26401E5DBD44666E2A9149A1EE5C9781B4B132207267923F3693478D87F170BC",
+                "PreviousTxnLgrSeq": 102059965
+              }
+            }
+          ],
+          "TransactionIndex": 4,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rJzpr3FMsGRtL4HjxnzAsKza3xGftbYumN",
+          "DeliverMax": "1",
+          "Destination": "r3Ss481oJzTkLydMLdVinFAuxdJ9VgHJzQ",
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 98015083,
+          "SigningPubKey": "ED5195C6D08B4781D14AD3BE9F99AFAB953DCDAF896DBD68E23717380D665BE7F3",
+          "TransactionType": "Payment",
+          "TxnSignature": "78434350538173521FC4EB52DF4BA9C00DD8E3B142BE42004D14E8BB8A72C544651296727C367F6B5AA32EAEABCA0D80F69895480FC17673FD7034E893CF9C01"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "5053D840582A5B15C6920E1510687CE709DED5ECB2172DD50DE7AF6B5FAEA713",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKUFFbHyL3TSXSEe2KLZLoE4xkYxRVpt18",
+                  "Balance": "79353181822",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 101380314
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "5528941433E7CA9C5073ABF6F6C4477CB69F3C9829F620391BEA9DB1AD5E3BA4",
+                "PreviousFields": {
+                  "Balance": "79419914082",
+                  "Sequence": 101380313
+                },
+                "PreviousTxnID": "B5E684E0CFEB273B2B9A827C72462E563E433F1C0148C3B7D166C07CB8BFF827",
+                "PreviousTxnLgrSeq": 102059900
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rwydHaV9v4cjy4qiZ4KojwnJueh8EzSw5H",
+                  "Balance": "370433023",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 90156990
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "56778BD3B086DCB5BD5C20AE92D3F34BB254241622764F32B00C3B966BFCC424",
+                "PreviousFields": {
+                  "Balance": "303700773"
+                },
+                "PreviousTxnID": "6892600AB6765039D9279C645797EB2572D01C3947953309E14B4698E15BD73E",
+                "PreviousTxnLgrSeq": 102034730
+              }
+            }
+          ],
+          "TransactionIndex": 3,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "66732250"
+        },
+        "tx_json": {
+          "Account": "rKUFFbHyL3TSXSEe2KLZLoE4xkYxRVpt18",
+          "DeliverMax": "66732250",
+          "Destination": "rwydHaV9v4cjy4qiZ4KojwnJueh8EzSw5H",
+          "Fee": "10",
+          "Flags": 0,
+          "LastLedgerSequence": 102060028,
+          "Sequence": 101380313,
+          "SigningPubKey": "EDEA989C6BFA5AC4F35EDD968BFF6265490FD64516282ACAD5D7A493A95A471EEB",
+          "TransactionType": "Payment",
+          "TxnSignature": "5F088139289BEB54C1C7227A86FA8202B4DDB9CFE72202A0681881AC9090620847FB84687F7CC3A8A01685EE2A34F18752ABF3E0512E20932435877C210C4405"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "576EB22DE1A7C8579314A9FD66955DDDA17C33682F42315E299A6CF506887A0A",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "Owner": "r4YzRuedfugFHJyCtkw4pDGdJEgDxYqdGn",
+                  "RootIndex": "062A3F799CD21EBC63287EEEFB1039742CE4501DEBAB3F933D5637BC00587C5D"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "062A3F799CD21EBC63287EEEFB1039742CE4501DEBAB3F933D5637BC00587C5D",
+                "PreviousTxnID": "666872C14B1F3C7AF39650EC95CF231D89315A3D1E73C6A66E89D2A6913B56D2",
+                "PreviousTxnLgrSeq": 102059963
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "r4YzRuedfugFHJyCtkw4pDGdJEgDxYqdGn",
+                  "BookDirectory": "EB6E2F22D46F3DA7D3F429EE845BF345AD624C51390AC0435406C73995C45800",
+                  "BookNode": "0",
+                  "Flags": 196608,
+                  "OwnerNode": "0",
+                  "PreviousTxnID": "666872C14B1F3C7AF39650EC95CF231D89315A3D1E73C6A66E89D2A6913B56D2",
+                  "PreviousTxnLgrSeq": 102059963,
+                  "Sequence": 96493657,
+                  "TakerGets": {
+                    "currency": "4242524C00000000000000000000000000000000",
+                    "issuer": "rH5CJsqvNqZGxrMyGaqLEoMWRYcVTAPZMt",
+                    "value": "1020.105833"
+                  },
+                  "TakerPays": {
+                    "currency": "524C555344000000000000000000000000000000",
+                    "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+                    "value": "194.62599187807"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "461E8B554B20FFBD7BA78E4BB27D568CAEFA48770A90E6877428AC66FA648BC2"
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "5406c73995c45800",
+                  "Flags": 0,
+                  "PreviousTxnID": "666872C14B1F3C7AF39650EC95CF231D89315A3D1E73C6A66E89D2A6913B56D2",
+                  "PreviousTxnLgrSeq": 102059963,
+                  "RootIndex": "EB6E2F22D46F3DA7D3F429EE845BF345AD624C51390AC0435406C73995C45800",
+                  "TakerGetsCurrency": "4242524C00000000000000000000000000000000",
+                  "TakerGetsIssuer": "B763087CAC6EB2D5254F94BDF934B946DBD1938A",
+                  "TakerPaysCurrency": "524C555344000000000000000000000000000000",
+                  "TakerPaysIssuer": "E5E961C6A025C9404AA7B662DD1DF975BE75D13E"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "EB6E2F22D46F3DA7D3F429EE845BF345AD624C51390AC0435406C73995C45800"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "r4YzRuedfugFHJyCtkw4pDGdJEgDxYqdGn",
+                  "Balance": "4110613",
+                  "Flags": 0,
+                  "OwnerCount": 5,
+                  "Sequence": 96493659
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "F85D99B7C2DF3C4B002C4564EBDF83A0C067C532D15731B950E2024E1928FE78",
+                "PreviousFields": {
+                  "Balance": "4110623",
+                  "OwnerCount": 6,
+                  "Sequence": 96493658
+                },
+                "PreviousTxnID": "666872C14B1F3C7AF39650EC95CF231D89315A3D1E73C6A66E89D2A6913B56D2",
+                "PreviousTxnLgrSeq": 102059963
+              }
+            }
+          ],
+          "TransactionIndex": 8,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "r4YzRuedfugFHJyCtkw4pDGdJEgDxYqdGn",
+          "Fee": "10",
+          "LastLedgerSequence": 102059983,
+          "OfferSequence": 96493657,
+          "Sequence": 96493658,
+          "SigningPubKey": "ED30155412797D9F7DA353D392D8B278E8A1C179A80D9BC6C4D6C071D13A927FB8",
+          "TransactionType": "OfferCancel",
+          "TxnSignature": "967743F27AED6CF6067B018F2F6EFE86FC60B5FF6E82247FD3CF736C81AD68BC9ED8C8A36A3651A09FF94AF684BDBEEC88503BAE3FDB81D5822E18BF643B2200"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "59C110020112C6A013E3E76BC2EADC5214FD0E224701D8B181D9E173517D0B8D",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "666",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-186939.6181638295"
+                  },
+                  "Flags": 16908288,
+                  "HighLimit": {
+                    "currency": "666",
+                    "issuer": "rfD5fzDHvh5WGiep3TgiSz2GcyqCHX7uCA",
+                    "value": "0"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "666",
+                    "issuer": "rhvf9fe6PP3GC8Bku2Ug7iQPjPDxYZfrxN",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "4C862452B4B34ED3AB0E06ACA874A3641BD0ED30FF71E503521637FE3DB67DD4",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "666",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-186950.4940796819"
+                  }
+                },
+                "PreviousTxnID": "E739FE680412D222451B0841E3F432DD56EFC6326D316B593787418C563C36DE",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "AMMID": "88D86D5293720E3AAAF455C1BC88CEF1E12A08E2DBD8E21BF3FB1769C711CA76",
+                  "Account": "rfD5fzDHvh5WGiep3TgiSz2GcyqCHX7uCA",
+                  "Balance": "10497906316",
+                  "Flags": 26214400,
+                  "OwnerCount": 1,
+                  "Sequence": 91755752
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "5DECB3091F6B011F9AAA7C0882B0CBE15F424E3BFE96D7A71F2925A1A9157FA7",
+                "PreviousFields": {
+                  "Balance": "10497295578"
+                },
+                "PreviousTxnID": "E739FE680412D222451B0841E3F432DD56EFC6326D316B593787418C563C36DE",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rh95jpNLbBsVSSZUbtV6ACp6sJ2w9fTUJ1",
+                  "Balance": "6328794",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 95805181
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "8E231153610B22032EF8A5AF59CCFF77355D11027FA4DEB4B32CCB6C45F908CC",
+                "PreviousFields": {
+                  "Balance": "6939542",
+                  "Sequence": 95805180
+                },
+                "PreviousTxnID": "9415F89D40A2237E4E4B42CDAB578EE83638B95F6B533ED51523471DB40E881C",
+                "PreviousTxnLgrSeq": 102059959
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "666",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "147.6822208602936"
+                  },
+                  "Flags": 1114112,
+                  "HighLimit": {
+                    "currency": "666",
+                    "issuer": "rhvf9fe6PP3GC8Bku2Ug7iQPjPDxYZfrxN",
+                    "value": "0"
+                  },
+                  "HighNode": "dd",
+                  "LowLimit": {
+                    "currency": "666",
+                    "issuer": "rh95jpNLbBsVSSZUbtV6ACp6sJ2w9fTUJ1",
+                    "value": "9998667.999767195"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "AEB283FA358785EFEAFC03F2B00632FAD7565AAD523B10C3B7D52A3D1ADE740E",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "666",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "136.8063050078936"
+                  }
+                },
+                "PreviousTxnID": "041756F2BE7D02C20E106A2EACB3412237F5B30B1BB5FA9A521CD6FAB8BD46BF",
+                "PreviousTxnLgrSeq": 102059953
+              }
+            }
+          ],
+          "DeliveredAmount": {
+            "currency": "666",
+            "issuer": "rhvf9fe6PP3GC8Bku2Ug7iQPjPDxYZfrxN",
+            "value": "10.8759158524"
+          },
+          "TransactionIndex": 36,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "666",
+            "issuer": "rhvf9fe6PP3GC8Bku2Ug7iQPjPDxYZfrxN",
+            "value": "10.8759158524"
+          }
+        },
+        "tx_json": {
+          "Account": "rh95jpNLbBsVSSZUbtV6ACp6sJ2w9fTUJ1",
+          "DeliverMax": {
+            "currency": "666",
+            "issuer": "rhvf9fe6PP3GC8Bku2Ug7iQPjPDxYZfrxN",
+            "value": "10.876881"
+          },
+          "DeliverMin": {
+            "currency": "666",
+            "issuer": "rhvf9fe6PP3GC8Bku2Ug7iQPjPDxYZfrxN",
+            "value": "10.768113"
+          },
+          "Destination": "rh95jpNLbBsVSSZUbtV6ACp6sJ2w9fTUJ1",
+          "Fee": "10",
+          "Flags": 131072,
+          "LastLedgerSequence": 102059988,
+          "SendMax": "610738",
+          "Sequence": 95805180,
+          "SigningPubKey": "ED6A4C39CC18C59471A13965071DEF3DB0C73E364030145ADFF892060AEB2DB893",
+          "TransactionType": "Payment",
+          "TxnSignature": "217FB80D4E24DDA6F706154580E99FF80203CA94F4CE7590C9C7F8131AE72BE50EAFDAC74981F5FE47472998319AF0D01A11843031201B5C020DB7E33135E408"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "5B37FF1A74829100465BBC68C69F09B4ED1B558E5857C04B70D0B5D39188464B",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "5874146934.967748"
+                  },
+                  "Flags": 16842752,
+                  "HighLimit": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rfKYWZ84fm9eVEdoTcsQCo1WdqMPyaUF5z",
+                    "value": "0"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rhckmDCzpKgtdaZET35kBXgbsJFEAXmrY5",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "685DCC4BA779FA183EFED10AA5EFD60F01100233052C344B0D07E252A14FFF6B",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "5874140885.242519"
+                  }
+                },
+                "PreviousTxnID": "619275090F57238FAD7F75FB92E787A8AD5DFB1C7CEA772F8222B7DB65CEACA5",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rUbkj1dx7WmJJqRfezFrVoYUHC5kN5tV28",
+                  "Balance": "1506595",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 95113215
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "730AE3437A45C916076AF66030D869DA8D0449A8914C8C7B52429E05B471EF7B",
+                "PreviousFields": {
+                  "Balance": "1486861",
+                  "Sequence": 95113214
+                },
+                "PreviousTxnID": "604FA31F6F63392A774D039E7023BF0B63EA84AA542ED1A189394E1993C22339",
+                "PreviousTxnLgrSeq": 102059952
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-46101.2934847268"
+                  },
+                  "Flags": 2228224,
+                  "HighLimit": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rUbkj1dx7WmJJqRfezFrVoYUHC5kN5tV28",
+                    "value": "79486490110.9606"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rfKYWZ84fm9eVEdoTcsQCo1WdqMPyaUF5z",
+                    "value": "0"
+                  },
+                  "LowNode": "133"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "739A7D8A41C1E1601D9BAD5E4020095CDDD95F0122A0F31752F893D56F6AE0D5",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5349474D41000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-52151.0187137268"
+                  }
+                },
+                "PreviousTxnID": "604FA31F6F63392A774D039E7023BF0B63EA84AA542ED1A189394E1993C22339",
+                "PreviousTxnLgrSeq": 102059952
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "AMMID": "5253CE1862B0CCB973DF780C478103457774782DC2A46EE55FB504ADF3E973EB",
+                  "Account": "rhckmDCzpKgtdaZET35kBXgbsJFEAXmrY5",
+                  "Balance": "19228409051",
+                  "Flags": 26214400,
+                  "OwnerCount": 1,
+                  "Sequence": 91575804
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "DFADB39E421B04E4A0CD42BF3EDE13749AACBBF2995103690514D928B5B03591",
+                "PreviousFields": {
+                  "Balance": "19228428795"
+                },
+                "PreviousTxnID": "619275090F57238FAD7F75FB92E787A8AD5DFB1C7CEA772F8222B7DB65CEACA5",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            }
+          ],
+          "DeliveredAmount": "19744",
+          "TransactionIndex": 24,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "19744"
+        },
+        "tx_json": {
+          "Account": "rUbkj1dx7WmJJqRfezFrVoYUHC5kN5tV28",
+          "DeliverMax": "19803",
+          "DeliverMin": "19605",
+          "Destination": "rUbkj1dx7WmJJqRfezFrVoYUHC5kN5tV28",
+          "Fee": "10",
+          "Flags": 131072,
+          "LastLedgerSequence": 102059988,
+          "SendMax": {
+            "currency": "5349474D41000000000000000000000000000000",
+            "issuer": "rfKYWZ84fm9eVEdoTcsQCo1WdqMPyaUF5z",
+            "value": "6049.725229"
+          },
+          "Sequence": 95113214,
+          "SigningPubKey": "ED2ECEC23FBCD8516D6DC3BFA3420E33D117834044EE20A58E3986A9814F21BA98",
+          "TransactionType": "Payment",
+          "TxnSignature": "F07AB199DA86FFDC1C0B8F3D5E8638036BF5F2969F5307F5CD3D219124FCC25151B4A6118FCBF160A2967705BD20029ED2AAB0A483457DCA2CA018CF82E74909"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "5DF8D2D3F2862648F1BB1362C10BE6867CC5A03B6950DED16B32814D94291569",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B213B046AE",
+                "NewFields": {
+                  "ExchangeRate": "4f0496b213b046ae",
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B213B046AE",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "4f0496fd9401a0bd",
+                  "Flags": 0,
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD9401A0BD",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD9401A0BD",
+                "PreviousTxnID": "8F3FF165F4999268F73D6A6D0550136FF2D799F41649B7451C6A6239DFE8E61B",
+                "PreviousTxnLgrSeq": 102059962
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD9401A0BD",
+                  "BookNode": "0",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "PreviousTxnID": "53892831B603B09EE7770CB1C1CB17C1D0D41195DA61DE8CAF8B6E0B0183EB6E",
+                  "PreviousTxnLgrSeq": 102059962,
+                  "Sequence": 102407904,
+                  "TakerGets": "1104000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "1.426275"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "6F2E6353DA2186F68FEC7022853180E8402AD4BE20331C92083CDD5A59D5CA5C"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "Balance": "113771028",
+                  "Flags": 0,
+                  "OwnerCount": 40,
+                  "Sequence": 102407921,
+                  "TicketCount": 2
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "92971C81C013188EEA42BB770CBD7D90D16176948B278ACECA3A4F75F2D3CD12",
+                "PreviousFields": {
+                  "Balance": "113771038",
+                  "Sequence": 102407920
+                },
+                "PreviousTxnID": "98A10C3D50B5B57C7ED15B92AAB90F8562157AE36F9E48780E810824B6ABFC72",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "B2C54DCD7EEF166AFF7CFCEAC7EC038E5BE825AAA2EE6EAF861C162413F25A3E",
+                "NewFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B213B046AE",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "Sequence": 102407920,
+                  "TakerGets": "1104000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "1.425917"
+                  }
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "f5",
+                  "Owner": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "RootIndex": "C7AAA515BF27CAE22F0EE44A425EA2907ACF55070863FAA48B7FAC1B0A7BEFBA"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CA6F6623267B07F4EAA823FB4EE9BE3D5C28747ADE181887FFF6A6DBAB1BC773",
+                "PreviousTxnID": "98A10C3D50B5B57C7ED15B92AAB90F8562157AE36F9E48780E810824B6ABFC72",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 33,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+          "Fee": "10",
+          "Flags": 65536,
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "F09F9490F09F90BBF09F8FB0"
+              }
+            }
+          ],
+          "OfferSequence": 102407904,
+          "Sequence": 102407920,
+          "SigningPubKey": "ED70E7FDB64B652320631287F7AAF7B911F744D0039DEC0BB0B308D46450358E68",
+          "TakerGets": "1104000",
+          "TakerPays": {
+            "currency": "5553444300000000000000000000000000000000",
+            "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+            "value": "1.425917"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "B54E88175B5476D86A7D6554E4913659F35A62117873ED324196B2A0E51045C903A364F5BB10B2BCE3162A8CEA47216018AE7E2B7FB0BD2DF512CAC9F6A9830F"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "642C9860D6B6E427A6855ABAF7A358B9D743AF283EBB6EC04746D3154288A1BE",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "Owner": "rBwV8RZ3CTC2bvRvJTo9Yj55njd1woFW1W",
+                  "RootIndex": "061D2020431B8DF9BA0AA76B157772D7BD41959E7A3BE232A436834DBB398E71"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "061D2020431B8DF9BA0AA76B157772D7BD41959E7A3BE232A436834DBB398E71",
+                "PreviousTxnID": "26CE211814D04A7177BB5317D28A4C4854E0C4404EDF16AEB64FB6B587188ACC",
+                "PreviousTxnLgrSeq": 102059952
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rBwV8RZ3CTC2bvRvJTo9Yj55njd1woFW1W",
+                  "Balance": "10539019",
+                  "Flags": 0,
+                  "OwnerCount": 2,
+                  "Sequence": 96003567
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "3C8D66CFEEF939C92513B1FEC839B355DF5E50482C7612D05BBC558A525DAD82",
+                "PreviousFields": {
+                  "Balance": "10539031",
+                  "OwnerCount": 1,
+                  "Sequence": 96003566
+                },
+                "PreviousTxnID": "AF2BE474C20AD23064CC201C147E6D5807DFDDE5FE275543FB005CA32332E733",
+                "PreviousTxnLgrSeq": 102059962
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "883645D32A34717FA1927A4302078094E4613552283E42C4560F464D98B05680",
+                "NewFields": {
+                  "ExchangeRate": "560f464d98b05680",
+                  "RootIndex": "883645D32A34717FA1927A4302078094E4613552283E42C4560F464D98B05680",
+                  "TakerGetsCurrency": "0000000000000000000000005852480000000000",
+                  "TakerGetsIssuer": "6253AE3A7A365BD8D6E9F878AB3DC4492D9CDA7E"
+                }
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "9F63D55E0CD8D31F952C96FDF657BA9A3CFBF4F098AC89237C333CCD5EFC403D",
+                "NewFields": {
+                  "Account": "rBwV8RZ3CTC2bvRvJTo9Yj55njd1woFW1W",
+                  "BookDirectory": "883645D32A34717FA1927A4302078094E4613552283E42C4560F464D98B05680",
+                  "Sequence": 96003566,
+                  "TakerGets": {
+                    "currency": "XRH",
+                    "issuer": "r9xu7pdBEx4DdiatMqAUFodgxaPkfFU1Zw",
+                    "value": "27143.94"
+                  },
+                  "TakerPays": "1167033"
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 22,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rBwV8RZ3CTC2bvRvJTo9Yj55njd1woFW1W",
+          "Fee": "12",
+          "Flags": 0,
+          "LastLedgerSequence": 102060268,
+          "Sequence": 96003566,
+          "SigningPubKey": "EDCBCA358BB095207C1F502DF84E3E4BD105F8A167B6A941126D3D2A84F7872D6E",
+          "TakerGets": {
+            "currency": "XRH",
+            "issuer": "r9xu7pdBEx4DdiatMqAUFodgxaPkfFU1Zw",
+            "value": "27143.94"
+          },
+          "TakerPays": "1167033",
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "1758885AA28CA48C794B269A009752C9044E044E78E8858A8407A23C945CC97C66BA4B9ACBCC45DB5E8803B588B78097C60D4EC10A205CC5AD55AED5ED9BE807"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "64E07AA19169BEF2231F5EB877D0F2DA33FCBB114C6D3BBCF3DB40D52E2F30B7",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rtLMG8Qc4wDjqrdBz3vVhbXwu7PG4N3RQ",
+                  "Balance": "28484806",
+                  "Flags": 0,
+                  "OwnerCount": 20,
+                  "Sequence": 99126401,
+                  "TicketCount": 20
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "A961DEC00B34D9BE47A82FD23C72C1C550CC562F722E82BE797B06C2AC7BF5EC",
+                "PreviousFields": {
+                  "Balance": "28484818",
+                  "Sequence": 99126400
+                },
+                "PreviousTxnID": "50B87308DCE3ABF2DBCAF4442A56B8C960AC89959299720242D4D5A8A2662BE5",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 29,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rtLMG8Qc4wDjqrdBz3vVhbXwu7PG4N3RQ",
+          "Fee": "12",
+          "LastLedgerSequence": 102059972,
+          "Sequence": 99126400,
+          "SigningPubKey": "ED691E3D84C5B3E2F75885981FDB515FD9C70C6F34F3DED443C68C4E4226BF9005",
+          "TransactionType": "AccountSet",
+          "TxnSignature": "5061C30BCEE9836933D30FB93CD7BDD459DECDB971EF71D2BBEB686E131D1D1356A2ACEB0A01BCB92ED382A1789B1BFCD91CCE99FA8848E4E9DD551E7B5CD30D"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "65EC6F226A78F852BDBE88EFA4D4EE51167CC4FDA1A2AF4263663B687309C2FC",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "8E07F9BB4D0B67248392DAED972407F3FFE1DF73B91FAABF5707E87BBDDD9ABF",
+                "NewFields": {
+                  "ExchangeRate": "5707e87bbddd9abf",
+                  "RootIndex": "8E07F9BB4D0B67248392DAED972407F3FFE1DF73B91FAABF5707E87BBDDD9ABF",
+                  "TakerGetsCurrency": "4C494F4E53000000000000000000000000000000",
+                  "TakerGetsIssuer": "A7BB36B062F46ABDE151791873231D83EEC223C2"
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rBbW6idAiqYJzUuk76FYqr347Pbx9oW5jh",
+                  "Balance": "4472845",
+                  "Flags": 0,
+                  "OwnerCount": 2,
+                  "Sequence": 98490202
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "C16596D03A5FFAA5F19C67816967D253CAFE24DE6E095675F8E43A38C9CAE9A4",
+                "PreviousFields": {
+                  "Balance": "4472857",
+                  "OwnerCount": 1,
+                  "Sequence": 98490201
+                },
+                "PreviousTxnID": "D740577788910B63F83BFD32FD27AD6B4C9BCE9DD2DDE2D45BD134998058F4C6",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "D9BB13C2264B0E5362AEF7E947AD32B47F13CA56C8F5CBB6F3368652F6CBBDE3",
+                "NewFields": {
+                  "Account": "rBbW6idAiqYJzUuk76FYqr347Pbx9oW5jh",
+                  "BookDirectory": "8E07F9BB4D0B67248392DAED972407F3FFE1DF73B91FAABF5707E87BBDDD9ABF",
+                  "Sequence": 98490201,
+                  "TakerGets": {
+                    "currency": "4C494F4E53000000000000000000000000000000",
+                    "issuer": "rGHtf1GTfXEXSPxmZfnQrUMGUpajYqAuzS",
+                    "value": "9595.96"
+                  },
+                  "TakerPays": "2136006"
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "Owner": "rBbW6idAiqYJzUuk76FYqr347Pbx9oW5jh",
+                  "RootIndex": "DE12B4D30912E7DEAB829D997A607089561FCDB1446CA9198A5176D46B1C180C"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "DE12B4D30912E7DEAB829D997A607089561FCDB1446CA9198A5176D46B1C180C",
+                "PreviousTxnID": "A9BCC6212DA971223A581C1E0BDD6164A65EE9ACDE3623EE0E55B06C95FC53DF",
+                "PreviousTxnLgrSeq": 102059946
+              }
+            }
+          ],
+          "TransactionIndex": 23,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rBbW6idAiqYJzUuk76FYqr347Pbx9oW5jh",
+          "Fee": "12",
+          "Flags": 0,
+          "LastLedgerSequence": 102060268,
+          "Sequence": 98490201,
+          "SigningPubKey": "ED3B48380BA803F9B8F0A9A71F1CF11973E1B4EE60025322D86618E6EF69836541",
+          "TakerGets": {
+            "currency": "4C494F4E53000000000000000000000000000000",
+            "issuer": "rGHtf1GTfXEXSPxmZfnQrUMGUpajYqAuzS",
+            "value": "9595.96"
+          },
+          "TakerPays": "2136006",
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "B044E9C06AA715B975671DE25BE5ADC2F24DE5995524E6F67C90725657ED71985178FC23E72759CF28D7BFA145DD2D62CBCB029C7B7BBF4026C059ADDEBF6108"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "66009AD30153FD0910C4534DAEED7BD7E400C4D0BAC8E908AEE3BAC3736C829A",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                  "Balance": "2569611",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102742722
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "008355F6F31CCF0142BEA1897C0114EAEE4CA79453D26BDAF965BB725774EB92",
+                "PreviousFields": {
+                  "Balance": "2569623",
+                  "Sequence": 102742721
+                },
+                "PreviousTxnID": "5EB39014BC1711EC135FAA73D62122E9C673882737742C5EA4F39F27C3C32DFA",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000131.74"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                    "value": "450000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "A485980D80764B11DB58C8DF382951364E3A1596242DBB9EFED5B67BDEF707F5",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000141.74"
+                  }
+                },
+                "PreviousTxnID": "5EB39014BC1711EC135FAA73D62122E9C673882737742C5EA4F39F27C3C32DFA",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999868.26"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+                    "value": "20000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "C6EC505035C40C78717E8F23BD446BAF1FF116FFA6FB91618D58CDE290009093",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999858.26"
+                  }
+                },
+                "PreviousTxnID": "5EB39014BC1711EC135FAA73D62122E9C673882737742C5EA4F39F27C3C32DFA",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 11,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "10"
+          }
+        },
+        "tx_json": {
+          "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+          "DeliverMax": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "10"
+          },
+          "Destination": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+          "Fee": "12",
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "3633363233393135"
+              }
+            },
+            {
+              "Memo": {
+                "MemoData": "363034383032353637"
+              }
+            }
+          ],
+          "Sequence": 102742721,
+          "SigningPubKey": "02D0767FF387937FDA2B661248F13BE0F149DDDB16864FECBE7C7C3F87EF750E49",
+          "SourceTag": 604802567,
+          "TransactionType": "Payment",
+          "TxnSignature": "30440220111ED064AEB8A6D46F7B58F7890DF235F9B1897CA1BEEE7DBE9C37349161261F02200244A468CEBC259008671561DC822D13DDC44A3B31EDEBA63C1C04933FEE7A38"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "665114CE0333974E0F52509949D18A6AE3682D885866CA132D287D84651FFA6E",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "ZRP",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-112191.92"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "ZRP",
+                    "issuer": "rD3z8hfuty8bcKLCVWCHPfhsU6wfE2gPqT",
+                    "value": "1589000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "ZRP",
+                    "issuer": "rZapJ1PZ297QAEXRGu3SZkAiwXbA7BNoe",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "0D9DC3DD6B6B681F0D1BBC1D5686427C90226BF4BD9E347B64F2CE401243488A",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "ZRP",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-112192.8"
+                  }
+                },
+                "PreviousTxnID": "75AEAA3C3672002C09D0A73537D315E32E05BEBC3F18E5163754859D512073A9",
+                "PreviousTxnLgrSeq": 102059960
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rD3z8hfuty8bcKLCVWCHPfhsU6wfE2gPqT",
+                  "Balance": "16991378",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 81135329
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "31654FA536187855FD281036B1BB45219CC11CAE5BC132A6EDCEE0BBF2C05DA5",
+                "PreviousFields": {
+                  "Balance": "16991388",
+                  "Sequence": 81135328
+                },
+                "PreviousTxnID": "75AEAA3C3672002C09D0A73537D315E32E05BEBC3F18E5163754859D512073A9",
+                "PreviousTxnLgrSeq": 102059960
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "ZRP",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-14924.73451610338"
+                  },
+                  "Flags": 2228224,
+                  "HighLimit": {
+                    "currency": "ZRP",
+                    "issuer": "rUNEer3ptfFXnrenuaspvoZ1KsSgvnCpj5",
+                    "value": "1589000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "ZRP",
+                    "issuer": "rZapJ1PZ297QAEXRGu3SZkAiwXbA7BNoe",
+                    "value": "0"
+                  },
+                  "LowNode": "1d"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "7760AB60FB7010F27E505FB4739CB074E3C66D6E725E6997E6F8F94E20BE5C98",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "ZRP",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-14923.85451610338"
+                  }
+                },
+                "PreviousTxnID": "75AEAA3C3672002C09D0A73537D315E32E05BEBC3F18E5163754859D512073A9",
+                "PreviousTxnLgrSeq": 102059960
+              }
+            }
+          ],
+          "TransactionIndex": 12,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "ZRP",
+            "issuer": "rZapJ1PZ297QAEXRGu3SZkAiwXbA7BNoe",
+            "value": "0.88"
+          }
+        },
+        "tx_json": {
+          "Account": "rD3z8hfuty8bcKLCVWCHPfhsU6wfE2gPqT",
+          "DeliverMax": {
+            "currency": "ZRP",
+            "issuer": "rZapJ1PZ297QAEXRGu3SZkAiwXbA7BNoe",
+            "value": "0.88"
+          },
+          "Destination": "rUNEer3ptfFXnrenuaspvoZ1KsSgvnCpj5",
+          "DestinationTag": 162,
+          "Fee": "10",
+          "Flags": 0,
+          "LastLedgerSequence": 102059988,
+          "Sequence": 81135328,
+          "SigningPubKey": "ED7CB1C23D544611DFFF24A7346AD328F537FE54CD704C324A5EC5ABFE899F1DCA",
+          "SourceTag": 13888813,
+          "TransactionType": "Payment",
+          "TxnSignature": "E995C57928AD6DFE3557DD3040D7425F89B5C8758493B263908CA779931049DFBA45D7BBAA818398DFBE53BE2E1FCC63090E524D68B25F387ED46477B3D9730E"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "673841E30D7FCBC26564689CF8DBEF5E73208DCE50B7AEF35FC4ABC6846D8C20",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+                  "Balance": "5141504",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 101701586
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "24F70A840373664933EA9B5168BBE08F5AF6126A33AB3557234180C05BCCC99A",
+                "PreviousFields": {
+                  "Balance": "5141516",
+                  "Sequence": 101701585
+                },
+                "PreviousTxnID": "A805688DF68876F1D06C70987365B5EFAABADA8CD94B0532AEF5413144F349E4",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000151.74"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                    "value": "450000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "A485980D80764B11DB58C8DF382951364E3A1596242DBB9EFED5B67BDEF707F5",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000131.74"
+                  }
+                },
+                "PreviousTxnID": "66009AD30153FD0910C4534DAEED7BD7E400C4D0BAC8E908AEE3BAC3736C829A",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999848.26"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+                    "value": "20000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "C6EC505035C40C78717E8F23BD446BAF1FF116FFA6FB91618D58CDE290009093",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999868.26"
+                  }
+                },
+                "PreviousTxnID": "66009AD30153FD0910C4534DAEED7BD7E400C4D0BAC8E908AEE3BAC3736C829A",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 18,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "20"
+          }
+        },
+        "tx_json": {
+          "Account": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+          "DeliverMax": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "20"
+          },
+          "Destination": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+          "Fee": "12",
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "3633363233393137"
+              }
+            },
+            {
+              "Memo": {
+                "MemoData": "363034383032353637"
+              }
+            }
+          ],
+          "Sequence": 101701585,
+          "SigningPubKey": "027EDE2FADC98FD23F066912B94B82DDC90FE219F5806A85B38CBE4D35D1086696",
+          "SourceTag": 604802567,
+          "TransactionType": "Payment",
+          "TxnSignature": "304402203F09029B316C1772B6B9EDAE58E771BF4BD8B0B82EEA3DB35EF39CB65A066D4102204EC7D8E7316E27A122961D83EEEB1CA6E2F9F38AE29024B9E1376C9A23E345C6"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "6BF275E7BF203571FE8191E94A6D1E5E9D8926D0138406808BAFB37BDC566450",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                  "Balance": "2569575",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102742725
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "008355F6F31CCF0142BEA1897C0114EAEE4CA79453D26BDAF965BB725774EB92",
+                "PreviousFields": {
+                  "Balance": "2569587",
+                  "Sequence": 102742724
+                },
+                "PreviousTxnID": "89B16F78C9826B17238A031CE55C1A76ADE2841FB7892756D4FDB77C1026EFDD",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000101.74"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                    "value": "450000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "A485980D80764B11DB58C8DF382951364E3A1596242DBB9EFED5B67BDEF707F5",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000131.74"
+                  }
+                },
+                "PreviousTxnID": "89B16F78C9826B17238A031CE55C1A76ADE2841FB7892756D4FDB77C1026EFDD",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999898.26"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+                    "value": "20000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "C6EC505035C40C78717E8F23BD446BAF1FF116FFA6FB91618D58CDE290009093",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999868.26"
+                  }
+                },
+                "PreviousTxnID": "89B16F78C9826B17238A031CE55C1A76ADE2841FB7892756D4FDB77C1026EFDD",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 41,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "30"
+          }
+        },
+        "tx_json": {
+          "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+          "DeliverMax": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "30"
+          },
+          "Destination": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+          "Fee": "12",
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "3633363233393139"
+              }
+            },
+            {
+              "Memo": {
+                "MemoData": "363034383032353637"
+              }
+            }
+          ],
+          "Sequence": 102742724,
+          "SigningPubKey": "02D0767FF387937FDA2B661248F13BE0F149DDDB16864FECBE7C7C3F87EF750E49",
+          "SourceTag": 604802567,
+          "TransactionType": "Payment",
+          "TxnSignature": "3044022076BF8A4525ADDC1959163E0C71E2D0C28CF35BA4C1B49F1A7E3DFF9ED44463F7022036BD40C81D8DD0FE85021D020D4DCC2DE5515A9A1F2D73CBB69F73EE906A4E6E"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "6F58B1C0FADC78BA4ACEA3FE749187A055F791D4088F98E99F32149E768B25E3",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rURqLmRpc7SEShZZ6U351rwDWmWxcUXVz2",
+                  "Balance": "17377008",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 96152948
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "1E034B1EE7533872B0AABF2DE177B6EF8D32C3DAD5F705E9F73735719D6EC5D3",
+                "PreviousFields": {
+                  "Balance": "12554875"
+                },
+                "PreviousTxnID": "E7504CBE68BC074262CF236CF33ABE2BC0976E880A422C99F97FCB1D695A3452",
+                "PreviousTxnLgrSeq": 102059964
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "ras7vo6L9g6Af8YZdcQ78dzeL7bgP3MTyY",
+                  "Balance": "17376995",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 96152960
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "F53A30E40F7B4EAF4C2C7539721C6E90E4A59B69E2567318AB4E56F047ED6A92",
+                "PreviousFields": {
+                  "Balance": "22199140",
+                  "Sequence": 96152959
+                },
+                "PreviousTxnID": "69E7BBE893D2C5622CE076C611D20A4E9E3295EA68E4ADF2EE69C75A7F1B3466",
+                "PreviousTxnLgrSeq": 102059964
+              }
+            }
+          ],
+          "TransactionIndex": 38,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "4822133"
+        },
+        "tx_json": {
+          "Account": "ras7vo6L9g6Af8YZdcQ78dzeL7bgP3MTyY",
+          "DeliverMax": "4822133",
+          "Destination": "rURqLmRpc7SEShZZ6U351rwDWmWxcUXVz2",
+          "Fee": "12",
+          "Flags": 0,
+          "LastLedgerSequence": 102060288,
+          "Sequence": 96152959,
+          "SigningPubKey": "EDBFDFEBFFCA286C6FACCA6D05045D39085554F5382F2E0D6BF5CBB00E522B36CE",
+          "TransactionType": "Payment",
+          "TxnSignature": "B5167C5DB63BA8E44446FD8052626D30E65D771F42F839DDE493D746191C993154B11E4A6989B2692BE8794FA0F5D7EDFF408B80F490B3810FD625F574FE3004"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "74895CE85AA77A528E869D22329A4A7F53F2797F35FEA127CD1DDFB00919ADC7",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKnp6Gg9w1EyHgLY6c7GdeixdxCct846tu",
+                  "Balance": "27516240",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 97798373
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "B52A42DE6C9B28506DA49968ED52857445608D001E6F4FDB209C9F193B5F0AE0",
+                "PreviousFields": {
+                  "Balance": "27516252",
+                  "Sequence": 97798372
+                },
+                "PreviousTxnID": "E60C9BD893E825E425FF6B19749300020A04F5CCF1AF155F55A419D1BB16CE83",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                  "Balance": "1486882",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102079571
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "D1FAC5A9C2D5CFBF03D654A102D9A337CD4A6E2C859220E0E44CEFFEEA49E63E",
+                "PreviousFields": {
+                  "Balance": "1486881"
+                },
+                "PreviousTxnID": "E60C9BD893E825E425FF6B19749300020A04F5CCF1AF155F55A419D1BB16CE83",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 2,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rKnp6Gg9w1EyHgLY6c7GdeixdxCct846tu",
+          "DeliverMax": "1",
+          "Destination": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 97798372,
+          "SigningPubKey": "ED19E643FA664809285ABDB9BDF17635CE94C77642E5CD1FF978F73CDD04BD1069",
+          "TransactionType": "Payment",
+          "TxnSignature": "73046D402E0D877609CE9ADF6269942B985AE7877C0F44AFB5E40613E990DB5B72F227CF0EB3E8DA124311C6E41B6FCABC1F19DED70827DA531CAB0E6FD24907"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "7A7623B2C2655F327707225080ABB51A3DCE7E58B6DB124DFD486660D828491E",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKnp6Gg9w1EyHgLY6c7GdeixdxCct846tu",
+                  "Balance": "27516264",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 97798371
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "B52A42DE6C9B28506DA49968ED52857445608D001E6F4FDB209C9F193B5F0AE0",
+                "PreviousFields": {
+                  "Balance": "27516276",
+                  "Sequence": 97798370
+                },
+                "PreviousTxnID": "0F57AF6C884740A4A1B06575D5986B07E77CE6EE608705BD2E3248B3334B2A91",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                  "Balance": "1486880",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102079571
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "D1FAC5A9C2D5CFBF03D654A102D9A337CD4A6E2C859220E0E44CEFFEEA49E63E",
+                "PreviousFields": {
+                  "Balance": "1486879"
+                },
+                "PreviousTxnID": "0F57AF6C884740A4A1B06575D5986B07E77CE6EE608705BD2E3248B3334B2A91",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 0,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rKnp6Gg9w1EyHgLY6c7GdeixdxCct846tu",
+          "DeliverMax": "1",
+          "Destination": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 97798370,
+          "SigningPubKey": "ED19E643FA664809285ABDB9BDF17635CE94C77642E5CD1FF978F73CDD04BD1069",
+          "TransactionType": "Payment",
+          "TxnSignature": "C6377C0765B56002BB165FC1EF5FF78D6EB5B3E39F2C8363C7D17C471484FCDF3182E81C5E9EE8CC23F770238E6EFA0E8CF43165C1AE16C7B0A04FF800A20A03"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "7E5936196B2C6EE86A5CF828A255102D813ADBB1DBD71400BA7B27117B769A75",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rUUWm73e6db4ewDZenLuG45bfgY8xK7gYm",
+                  "Balance": "82984678",
+                  "Flags": 0,
+                  "OwnerCount": 5,
+                  "Sequence": 101686344
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "0E1E0B852F4C244F0FB7C8D0C5DA54C73D111AA6725981287E4807432394CEDC",
+                "PreviousFields": {
+                  "Balance": "82994690",
+                  "Sequence": 101686343
+                },
+                "PreviousTxnID": "8212550D8D8135AEDD8E605372B8E8D1968B6F1E9B19DDB9BA6C59C991466338",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rJGb4etn9GSwNHYVu7dNMbdiVgzqxaTSUG",
+                  "Balance": "1501695028029",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 86622693
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "8EB322D489D5899DE90DD1F9A1F5CC541D3261B4BE25279F6F018FDF6D5C20C8",
+                "PreviousFields": {
+                  "Balance": "1501695018029"
+                },
+                "PreviousTxnID": "9D5FD9FAD0956A6FC377EAE8558DD46218B5A395D1B1402975EC6897F15A2C70",
+                "PreviousTxnLgrSeq": 102059865
+              }
+            }
+          ],
+          "TransactionIndex": 25,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "10000"
+        },
+        "tx_json": {
+          "Account": "rUUWm73e6db4ewDZenLuG45bfgY8xK7gYm",
+          "DeliverMax": "10000",
+          "Destination": "rJGb4etn9GSwNHYVu7dNMbdiVgzqxaTSUG",
+          "Fee": "12",
+          "LastLedgerSequence": 102060967,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "4669727374204C6564676572207472616E73616374696F6E20666565"
+              }
+            }
+          ],
+          "Sequence": 101686343,
+          "SigningPubKey": "0208EAF1441B86BA0C386AA5807BF4794C29C72A6B8C2F0B2DD25CB5A1272218FF",
+          "SourceTag": 74920348,
+          "TransactionType": "Payment",
+          "TxnSignature": "3045022100DDA1EC71D87E0DC69A1FCDC25DF0EBC611F6929D7817894C199A3B6B7686E4D902205CC802BB8DBB18EADF4D3C9350E6F855CD7318960F38AA43286C6E6CA075DA70"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "8337793AACFBDD1B32F7A3CABF01B3EC5C62B276A8D2912B4EAF3FA27DD56DCC",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "1",
+                  "Owner": "rfmdBKhtJw2J22rw1JxQcchQTM68qzE4N2",
+                  "RootIndex": "49B537464A9659478275132402EB6D5E8723F42ED20DB3CF4A4527A9A3F1589A"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "1473A2D262BE0D2BA5B25E9D82B4528D81BFE17B9458864A7D578594E64AC604",
+                "PreviousTxnID": "ECC24C18CF267545F3ADEC59964C392C1D8FAE72DC5F54923582443F88D5F2A7",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rfmdBKhtJw2J22rw1JxQcchQTM68qzE4N2",
+                  "Balance": "282828398687",
+                  "Flags": 0,
+                  "OwnerCount": 49,
+                  "Sequence": 120901684
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "6BC9286C5146B76D0D140873B509D72581AABEB79037BF1D9849830FBF5A9FE6",
+                "PreviousFields": {
+                  "Balance": "282828398702",
+                  "Sequence": 120901683
+                },
+                "PreviousTxnID": "ECC24C18CF267545F3ADEC59964C392C1D8FAE72DC5F54923582443F88D5F2A7",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rfmdBKhtJw2J22rw1JxQcchQTM68qzE4N2",
+                  "BookDirectory": "CFEC8953D22B1B50F20F46ECBCD51990A26BDB71951ED8265A1B935237F347C4",
+                  "BookNode": "0",
+                  "Flags": 0,
+                  "OwnerNode": "2",
+                  "PreviousTxnID": "0859E62F9434ADF1BE0B9BBB3E2A530050293956265AB43DA83E0D743F8042A2",
+                  "PreviousTxnLgrSeq": 102059969,
+                  "Sequence": 120901681,
+                  "TakerGets": {
+                    "currency": "524C555344000000000000000000000000000000",
+                    "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+                    "value": "9979.4517318744"
+                  },
+                  "TakerPays": "7745856540"
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "AA09028030BC8F79C7B60554AF581DBC882246E9A3945340274C6819C0BB3A41"
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "CF3A58D491F23677F0A1DF705605F04183015AC804C46F862D6EAA2E41E86E9A",
+                "NewFields": {
+                  "Account": "rfmdBKhtJw2J22rw1JxQcchQTM68qzE4N2",
+                  "BookDirectory": "CFEC8953D22B1B50F20F46ECBCD51990A26BDB71951ED8265A1B90A327CD7365",
+                  "OwnerNode": "2",
+                  "Sequence": 120901683,
+                  "TakerGets": {
+                    "currency": "524C555344000000000000000000000000000000",
+                    "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+                    "value": "9979.440866651"
+                  },
+                  "TakerPays": "7742903260"
+                }
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CFEC8953D22B1B50F20F46ECBCD51990A26BDB71951ED8265A1B90A327CD7365",
+                "NewFields": {
+                  "ExchangeRate": "5a1b90a327cd7365",
+                  "RootIndex": "CFEC8953D22B1B50F20F46ECBCD51990A26BDB71951ED8265A1B90A327CD7365",
+                  "TakerGetsCurrency": "524C555344000000000000000000000000000000",
+                  "TakerGetsIssuer": "E5E961C6A025C9404AA7B662DD1DF975BE75D13E"
+                }
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "5a1b935237f347c4",
+                  "Flags": 0,
+                  "PreviousTxnID": "0859E62F9434ADF1BE0B9BBB3E2A530050293956265AB43DA83E0D743F8042A2",
+                  "PreviousTxnLgrSeq": 102059969,
+                  "RootIndex": "CFEC8953D22B1B50F20F46ECBCD51990A26BDB71951ED8265A1B935237F347C4",
+                  "TakerGetsCurrency": "524C555344000000000000000000000000000000",
+                  "TakerGetsIssuer": "E5E961C6A025C9404AA7B662DD1DF975BE75D13E",
+                  "TakerPaysCurrency": "0000000000000000000000000000000000000000",
+                  "TakerPaysIssuer": "0000000000000000000000000000000000000000"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CFEC8953D22B1B50F20F46ECBCD51990A26BDB71951ED8265A1B935237F347C4"
+              }
+            }
+          ],
+          "TransactionIndex": 21,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rfmdBKhtJw2J22rw1JxQcchQTM68qzE4N2",
+          "Fee": "15",
+          "Flags": 0,
+          "LastLedgerSequence": 102059972,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "44737855496A6C726B43796646345A786C627A4267",
+                "MemoType": "696E7465726E616C6F726465726964"
+              }
+            }
+          ],
+          "OfferSequence": 120901681,
+          "Sequence": 120901683,
+          "SigningPubKey": "034D6788B751D18BBE92CAF1255431512D6D187446D47FAEE20FDB0BFA8144DB1E",
+          "TakerGets": {
+            "currency": "524C555344000000000000000000000000000000",
+            "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+            "value": "9979.440866651"
+          },
+          "TakerPays": "7742903260",
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "3045022100D5D7F0CE4D9772FF3FB378BE0ADFDA08BD6041ED4F93DE9F6ABB4DBDC3C6F7F202206185C62B698FD34703F78997311E61FA09C8AD16ABF6621B3900E4D007C0256D"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "89B16F78C9826B17238A031CE55C1A76ADE2841FB7892756D4FDB77C1026EFDD",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                  "Balance": "2569587",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102742724
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "008355F6F31CCF0142BEA1897C0114EAEE4CA79453D26BDAF965BB725774EB92",
+                "PreviousFields": {
+                  "Balance": "2569599",
+                  "Sequence": 102742723
+                },
+                "PreviousTxnID": "3CED713B681B94907BD7C492A755CF53883AE3D50C2739690E760625EC781D50",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000131.74"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+                    "value": "450000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "A485980D80764B11DB58C8DF382951364E3A1596242DBB9EFED5B67BDEF707F5",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-390000151.74"
+                  }
+                },
+                "PreviousTxnID": "673841E30D7FCBC26564689CF8DBEF5E73208DCE50B7AEF35FC4ABC6846D8C20",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999868.26"
+                  },
+                  "Flags": 131072,
+                  "HighLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+                    "value": "20000000"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "C6EC505035C40C78717E8F23BD446BAF1FF116FFA6FB91618D58CDE290009093",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4339425200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "-19999848.26"
+                  }
+                },
+                "PreviousTxnID": "673841E30D7FCBC26564689CF8DBEF5E73208DCE50B7AEF35FC4ABC6846D8C20",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 40,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "20"
+          }
+        },
+        "tx_json": {
+          "Account": "rPTpLbCYamqHCVsCv4JB214mwp9EvCaYA8",
+          "DeliverMax": {
+            "currency": "4339425200000000000000000000000000000000",
+            "issuer": "rBCf85rmfGBTAQrqyiNv5fxTvJ5A4EQXWg",
+            "value": "20"
+          },
+          "Destination": "rGZxn437AMeTji1sUnbP4AT1zC6LNFpRei",
+          "Fee": "12",
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "3633363233393138"
+              }
+            },
+            {
+              "Memo": {
+                "MemoData": "363034383032353637"
+              }
+            }
+          ],
+          "Sequence": 102742723,
+          "SigningPubKey": "02D0767FF387937FDA2B661248F13BE0F149DDDB16864FECBE7C7C3F87EF750E49",
+          "SourceTag": 604802567,
+          "TransactionType": "Payment",
+          "TxnSignature": "30450221009CE17801C708C2ABFE37E08B4E6215F2BD5F56795E2D3521A5BCEEC43B7FB9BA02201EA60B0575FC7B21B2059AD7BEF97AB53BF7A1F56A95FD43190E60A88CC733B9"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "98A10C3D50B5B57C7ED15B92AAB90F8562157AE36F9E48780E810824B6ABFC72",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B230E20D62",
+                "NewFields": {
+                  "ExchangeRate": "4f0496b230e20d62",
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B230E20D62",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "4f0496fd8068fbcd",
+                  "Flags": 0,
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD8068FBCD",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD8068FBCD",
+                "PreviousTxnID": "C930C48DCD5E294DFED463E20AF50A27BB6E3D509CB503BDF92EEF65DC166A9C",
+                "PreviousTxnLgrSeq": 102059963
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD8068FBCD",
+                  "BookNode": "0",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "PreviousTxnID": "C930C48DCD5E294DFED463E20AF50A27BB6E3D509CB503BDF92EEF65DC166A9C",
+                  "PreviousTxnLgrSeq": 102059963,
+                  "Sequence": 102407910,
+                  "TakerGets": "1620000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "2.092903"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "56FF9C76BC32AFAEC10B0C0FBEB324E3F7B3DD2672E09346105BCBFBA48B41A8"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "Balance": "113771038",
+                  "Flags": 0,
+                  "OwnerCount": 40,
+                  "Sequence": 102407920,
+                  "TicketCount": 2
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "92971C81C013188EEA42BB770CBD7D90D16176948B278ACECA3A4F75F2D3CD12",
+                "PreviousFields": {
+                  "Balance": "113771048",
+                  "Sequence": 102407919
+                },
+                "PreviousTxnID": "C322712B2C0CA974131BFC40F8C75BF77DE34030C46D7D61861E5359D8A6D789",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "f5",
+                  "Owner": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "RootIndex": "C7AAA515BF27CAE22F0EE44A425EA2907ACF55070863FAA48B7FAC1B0A7BEFBA"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CA6F6623267B07F4EAA823FB4EE9BE3D5C28747ADE181887FFF6A6DBAB1BC773",
+                "PreviousTxnID": "C322712B2C0CA974131BFC40F8C75BF77DE34030C46D7D61861E5359D8A6D789",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "E59487AF539E079C4B37B82D4E4E6C4772D43AA01FD73F7ECEA9BA8A3DD4C5E3",
+                "NewFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B230E20D62",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "Sequence": 102407919,
+                  "TakerGets": "1620000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "2.092379"
+                  }
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 32,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+          "Fee": "10",
+          "Flags": 65536,
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "F09F9490F09F90BBF09F8FB0"
+              }
+            }
+          ],
+          "OfferSequence": 102407910,
+          "Sequence": 102407919,
+          "SigningPubKey": "ED70E7FDB64B652320631287F7AAF7B911F744D0039DEC0BB0B308D46450358E68",
+          "TakerGets": "1620000",
+          "TakerPays": {
+            "currency": "5553444300000000000000000000000000000000",
+            "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+            "value": "2.092379"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "E917F7323BAE6FF9C460B3A004BA74B467631145D03C96A91109E2335DA5E6D4FDE5C48A5F8F92E03491BB3B0D594484F1A85CF1A8B5000786245B823E685F0A"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "A35FCB6A928B9164E0C093645F74D37634EDAEDE64A92E9BEFD9099A796D5935",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "318874.7946282"
+                  },
+                  "Flags": 1114112,
+                  "HighLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+                    "value": "0"
+                  },
+                  "HighNode": "19",
+                  "LowLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                    "value": "9999999999999999"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "08E8AE618CEA518CE7760170A12BDCADDE5047B19404B8C401D2F9098F880F01",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "318704.3563267"
+                  }
+                },
+                "PreviousTxnID": "26CA62FFBEB3A66B1CFBADF7A3D9436202D45AE6C42A59EBD8B32DAEADD8568B",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "AMMID": "337D3A4299D5B5987BC88A1379555B2063AD22710548E9AD9E117908686A4B14",
+                  "Account": "rExMKbscGgHe7uxhGM5phwv7wocM2TeFiw",
+                  "Balance": "312056465",
+                  "Flags": 26214400,
+                  "OwnerCount": 1,
+                  "Sequence": 93922904
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "81AA99EC587649019181DE23028AA03DBA862904CB8F65BA875C5DDFCF60B4D4",
+                "PreviousFields": {
+                  "Balance": "312056365"
+                },
+                "PreviousTxnID": "26CA62FFBEB3A66B1CFBADF7A3D9436202D45AE6C42A59EBD8B32DAEADD8568B",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "531863569.1666443"
+                  },
+                  "Flags": 16842752,
+                  "HighLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+                    "value": "0"
+                  },
+                  "HighNode": "18",
+                  "LowLimit": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rExMKbscGgHe7uxhGM5phwv7wocM2TeFiw",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "CA8DA26170AD86AEC75B3F840DEA4F6A59E846229D948B674DF9759884554AD4",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "5745495244000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "531863739.6049458"
+                  }
+                },
+                "PreviousTxnID": "26CA62FFBEB3A66B1CFBADF7A3D9436202D45AE6C42A59EBD8B32DAEADD8568B",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                  "Balance": "1299868",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102079573
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "D1FAC5A9C2D5CFBF03D654A102D9A337CD4A6E2C859220E0E44CEFFEEA49E63E",
+                "PreviousFields": {
+                  "Balance": "1299988",
+                  "Sequence": 102079572
+                },
+                "PreviousTxnID": "26CA62FFBEB3A66B1CFBADF7A3D9436202D45AE6C42A59EBD8B32DAEADD8568B",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "DeliveredAmount": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "170.4383015"
+          },
+          "TransactionIndex": 6,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "170.4383015"
+          }
+        },
+        "tx_json": {
+          "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "DeliverMax": {
+            "currency": "5745495244000000000000000000000000000000",
+            "issuer": "rPoYfmKWCbjZNiBK1qQJNuA4z17vTVP8gj",
+            "value": "9999999999999999"
+          },
+          "Destination": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "Fee": "20",
+          "Flags": 131072,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "486F72697A6F6E20566F6C756D6520426F6F73746572"
+              }
+            }
+          ],
+          "SendMax": "100",
+          "Sequence": 102079572,
+          "SigningPubKey": "03549D03004AC7E87B1990B5A0A920EA095322949AE95FF5277EC2C20EA2EE43F8",
+          "SourceTag": 222,
+          "TransactionType": "Payment",
+          "TxnSignature": "30450221008D618BAB58E25FA6DEF80B15124C995518A19D02A8A0417FC91FF232D0F3E13502203B5773AB40BC1BA4BC9D39EFAB090445DCAB36D2B4C4434B1B0AAF731B44BC40"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "A43E3A84805165D763A2091DDE274D4760A59F380F96C6476190174A63B96F68",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B22948D2A7",
+                "NewFields": {
+                  "ExchangeRate": "4f0496b22948d2a7",
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B22948D2A7",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "4f0496fd9401a0bd",
+                  "Flags": 0,
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD9401A0BD",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD9401A0BD",
+                "PreviousTxnID": "5DF8D2D3F2862648F1BB1362C10BE6867CC5A03B6950DED16B32814D94291569",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "50E4F0CA0F5B99CB8799E5E2F803AC2E06E4715ECCAA6858177AD278D4BCB3AF",
+                "NewFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B22948D2A7",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "Sequence": 102407922,
+                  "TakerGets": "1840000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "2.376529"
+                  }
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "Balance": "113771008",
+                  "Flags": 0,
+                  "OwnerCount": 40,
+                  "Sequence": 102407923,
+                  "TicketCount": 2
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "92971C81C013188EEA42BB770CBD7D90D16176948B278ACECA3A4F75F2D3CD12",
+                "PreviousFields": {
+                  "Balance": "113771018",
+                  "Sequence": 102407922
+                },
+                "PreviousTxnID": "C2AAFBC174D980669A194A471FB2C324C56EF65E386B9EE0C26064CDA1F2CA8D",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD9401A0BD",
+                  "BookNode": "0",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "PreviousTxnID": "8F3FF165F4999268F73D6A6D0550136FF2D799F41649B7451C6A6239DFE8E61B",
+                  "PreviousTxnLgrSeq": 102059962,
+                  "Sequence": 102407906,
+                  "TakerGets": "1840000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "2.377125"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "A384E3380F95FDBF84C90DFC7B30785960CD3FD0AFA10B00B9173DE357C460EB"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "f5",
+                  "Owner": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "RootIndex": "C7AAA515BF27CAE22F0EE44A425EA2907ACF55070863FAA48B7FAC1B0A7BEFBA"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CA6F6623267B07F4EAA823FB4EE9BE3D5C28747ADE181887FFF6A6DBAB1BC773",
+                "PreviousTxnID": "C2AAFBC174D980669A194A471FB2C324C56EF65E386B9EE0C26064CDA1F2CA8D",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 35,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+          "Fee": "10",
+          "Flags": 65536,
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "F09F9490F09F90BBF09F8FB0"
+              }
+            }
+          ],
+          "OfferSequence": 102407906,
+          "Sequence": 102407922,
+          "SigningPubKey": "ED70E7FDB64B652320631287F7AAF7B911F744D0039DEC0BB0B308D46450358E68",
+          "TakerGets": "1840000",
+          "TakerPays": {
+            "currency": "5553444300000000000000000000000000000000",
+            "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+            "value": "2.376529"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "F22604D333DE7DECDE1D4B05055884DED3ED195DC99A9AC82A994D0E6C38DB4FBBB77FCAA24AE5EC76016C13B51A228BD60B484728ACE7271434914AA0B2F007"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "B2B17C249435485EBD35195168A7A7D2F4410D93AF167A12B3DE43D5EB7FF862",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rBuZfn1m4tA6znziHsRp9AyC1M3qg6rgbF",
+                  "Balance": "7074954446570",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 94310796
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "262F97341A78402883F87A3097463BB0AAA3F84B6326CC0C5333DFD9AC1626AA",
+                "PreviousFields": {
+                  "Balance": "7074850846570"
+                },
+                "PreviousTxnID": "09A355A50AC9B68540F6D07F3D35A3C388FFBB1353CCBEBDF6E989E666BAC081",
+                "PreviousTxnLgrSeq": 102059952
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "r4L4mEcfn9Kw8DYDu1u5Xm8ephEeAhgm2Z",
+                  "Balance": "3619540",
+                  "Flags": 0,
+                  "OwnerCount": 8,
+                  "Sequence": 96858229
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "8F92EEA0F5E9701FB440127F4149D82E5997AA1D98E59C1C173D72EC209CE4F8",
+                "PreviousFields": {
+                  "Balance": "107219552",
+                  "Sequence": 96858228
+                },
+                "PreviousTxnID": "A9A51756C7927D617B2C2CCB0593F0544AD8DD1E385B9F4986448DFFB00B315F",
+                "PreviousTxnLgrSeq": 102059842
+              }
+            }
+          ],
+          "TransactionIndex": 9,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "103600000"
+        },
+        "tx_json": {
+          "Account": "r4L4mEcfn9Kw8DYDu1u5Xm8ephEeAhgm2Z",
+          "DeliverMax": "103600000",
+          "Destination": "rBuZfn1m4tA6znziHsRp9AyC1M3qg6rgbF",
+          "DestinationTag": 6471474,
+          "Fee": "12",
+          "LastLedgerSequence": 102059988,
+          "Sequence": 96858228,
+          "SigningPubKey": "0223C0C27C43B45698006558767EBCB0226181159FF9CF11B712DD7EE9D8D0B95B",
+          "TransactionType": "Payment",
+          "TxnSignature": "3045022100A826536B81A1A838CD1878774F019287934D71664E1DE3969F6A8ADD43ECF09902202DCFADB064A01AAC236AF41EEF359D36C8516D84B4576D0D5F292A72705E6C9B"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "C2AAFBC174D980669A194A471FB2C324C56EF65E386B9EE0C26064CDA1F2CA8D",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B223571F33",
+                "NewFields": {
+                  "ExchangeRate": "4f0496b223571f33",
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B223571F33",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                }
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "4f0496fd99754553",
+                  "Flags": 0,
+                  "PreviousTxnID": "6954BA12FA2F514C98902DADDBD499049EC5601B1B6FA80794743BD5084AC65C",
+                  "PreviousTxnLgrSeq": 102059959,
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD99754553",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD99754553"
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD99754553",
+                  "BookNode": "0",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "PreviousTxnID": "6954BA12FA2F514C98902DADDBD499049EC5601B1B6FA80794743BD5084AC65C",
+                  "PreviousTxnLgrSeq": 102059959,
+                  "Sequence": 102407891,
+                  "TakerGets": "1842000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "2.379709"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "7FD13180F531CE62A9C0E8D346F4B2203BFDA4DA27E54AC1006BD9A5DF4DC5C2"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "Balance": "113771018",
+                  "Flags": 0,
+                  "OwnerCount": 40,
+                  "Sequence": 102407922,
+                  "TicketCount": 2
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "92971C81C013188EEA42BB770CBD7D90D16176948B278ACECA3A4F75F2D3CD12",
+                "PreviousFields": {
+                  "Balance": "113771028",
+                  "Sequence": 102407921
+                },
+                "PreviousTxnID": "5DF8D2D3F2862648F1BB1362C10BE6867CC5A03B6950DED16B32814D94291569",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "f5",
+                  "Owner": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "RootIndex": "C7AAA515BF27CAE22F0EE44A425EA2907ACF55070863FAA48B7FAC1B0A7BEFBA"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CA6F6623267B07F4EAA823FB4EE9BE3D5C28747ADE181887FFF6A6DBAB1BC773",
+                "PreviousTxnID": "5DF8D2D3F2862648F1BB1362C10BE6867CC5A03B6950DED16B32814D94291569",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "CEB1A2F53B729263FBD87EAB9979C96F11DB3E11CA7DF8E59A286E634E33DF04",
+                "NewFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B223571F33",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "Sequence": 102407921,
+                  "TakerGets": "1842000",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "2.379112"
+                  }
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 34,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+          "Fee": "10",
+          "Flags": 65536,
+          "LastLedgerSequence": 102059988,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "F09F9490F09F90BBF09F8FB0"
+              }
+            }
+          ],
+          "OfferSequence": 102407891,
+          "Sequence": 102407921,
+          "SigningPubKey": "ED70E7FDB64B652320631287F7AAF7B911F744D0039DEC0BB0B308D46450358E68",
+          "TakerGets": "1842000",
+          "TakerPays": {
+            "currency": "5553444300000000000000000000000000000000",
+            "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+            "value": "2.379112"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "6EF2055F3C757731D8B8140C77A0ED60C33B24F58CE9737BD9DCDD2C0A6473EDA22ACEFDDB36F4E869F56F4A1C2DF59CD5732757F148294A3FC352474839DF09"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "C322712B2C0CA974131BFC40F8C75BF77DE34030C46D7D61861E5359D8A6D789",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "019A4CBFCFCD101B7AFDC339EAD81FD5E2669AA0D6E49569FA80038FF4662078",
+                "NewFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B221D1A8F2",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "Sequence": 102407918,
+                  "TakerGets": "3892902",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "5.02804"
+                  }
+                }
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B221D1A8F2",
+                "NewFields": {
+                  "ExchangeRate": "4f0496b221d1a8f2",
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496B221D1A8F2",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                }
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "4f0496fd8d207374",
+                  "Flags": 0,
+                  "PreviousTxnID": "3DF2A4D64F4879E2441DD577FB8901096E980D155F137B002CD965903CA3FD53",
+                  "PreviousTxnLgrSeq": 102059959,
+                  "RootIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD8D207374",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "5553444300000000000000000000000000000000",
+                  "TakerPaysIssuer": "ACF3278B42F2ACC71989C99661DAB9AF8C081981"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD8D207374"
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "BookDirectory": "29958A9E8FDB4462AB486E269C735F52ADDAEDF354F9F40E4F0496FD8D207374",
+                  "BookNode": "0",
+                  "Flags": 65536,
+                  "OwnerNode": "f6",
+                  "PreviousTxnID": "3DF2A4D64F4879E2441DD577FB8901096E980D155F137B002CD965903CA3FD53",
+                  "PreviousTxnLgrSeq": 102059959,
+                  "Sequence": 102407894,
+                  "TakerGets": "3892902",
+                  "TakerPays": {
+                    "currency": "5553444300000000000000000000000000000000",
+                    "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+                    "value": "5.029301"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "37FFE851BD2491A8286C73A2434FA8D82E8551D9AF14800F217B4DF2F42DB899"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "Balance": "113771048",
+                  "Flags": 0,
+                  "OwnerCount": 40,
+                  "Sequence": 102407919,
+                  "TicketCount": 2
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "92971C81C013188EEA42BB770CBD7D90D16176948B278ACECA3A4F75F2D3CD12",
+                "PreviousFields": {
+                  "Balance": "113771058",
+                  "Sequence": 102407918
+                },
+                "PreviousTxnID": "EDDE18FD4E9788FB394132FD44D2FC452B83284F5115EFFD30B2B6A07153B78D",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "f5",
+                  "Owner": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+                  "RootIndex": "C7AAA515BF27CAE22F0EE44A425EA2907ACF55070863FAA48B7FAC1B0A7BEFBA"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "CA6F6623267B07F4EAA823FB4EE9BE3D5C28747ADE181887FFF6A6DBAB1BC773",
+                "PreviousTxnID": "EDDE18FD4E9788FB394132FD44D2FC452B83284F5115EFFD30B2B6A07153B78D",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            }
+          ],
+          "TransactionIndex": 31,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rhR6f8dpeqcjGm5pLVVcyvRtCDFaSwBF1S",
+          "Fee": "10",
+          "Flags": 65536,
+          "LastLedgerSequence": 102059987,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "F09F9490F09F90BBF09F8FB0"
+              }
+            }
+          ],
+          "OfferSequence": 102407894,
+          "Sequence": 102407918,
+          "SigningPubKey": "ED70E7FDB64B652320631287F7AAF7B911F744D0039DEC0BB0B308D46450358E68",
+          "TakerGets": "3892902",
+          "TakerPays": {
+            "currency": "5553444300000000000000000000000000000000",
+            "issuer": "rGm7WCVp9gb4jZHWTEtGUr4dd74z2XuWhE",
+            "value": "5.02804"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "AC42D525B55EA199C8AC3005B20818052A1E1663EE2B1D1CCF4E0E65501E5251ABC1DDE1FA4301003707411EE554F5C9BADBF16416E71B7F41814DD99CA30203"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "C511A56B5DAC7CAB800C85C7DE84E71ECBEB361D14D95541DEBF94939E7CAD0A",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rsbfd5ZYWqy6XXf6hndPbRjDAzfmWc1CeQ",
+                  "Balance": "13887124124859",
+                  "Flags": 1179648,
+                  "OwnerCount": 1,
+                  "Sequence": 1811606
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "BDB47895D81FDDE10344429CFD255F1A9DB2DF62DD410D459A772559B61461F3",
+                "PreviousFields": {
+                  "Balance": "13888247124904",
+                  "Sequence": 1811605
+                },
+                "PreviousTxnID": "2C98EC3ECE4EEC3E7F8E8D9B9F7AC0F1C63D80762F8EBE08D37DCDE348EB3016",
+                "PreviousTxnLgrSeq": 102059967
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rLHzPsX6oXkzU2qL12kHCH8G8cnZv1rBJh",
+                  "Balance": "161303222901",
+                  "Flags": 131072,
+                  "MessageKey": "02000000000000000000000000B34A2633153CD76E93265DCC72DB5E6D5CBC372F",
+                  "OwnerCount": 2,
+                  "Sequence": 2530221
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "CFAFBE212FBA5490C7F0E2C8844200852C379ABFA389CC4C02BCD1ACA283742C",
+                "PreviousFields": {
+                  "Balance": "160180222901"
+                },
+                "PreviousTxnID": "27EC4D276122099F8C2B2F8B176494C334C0D06B0DB4A5BCCBC2FBAA0C374C44",
+                "PreviousTxnLgrSeq": 102059962
+              }
+            }
+          ],
+          "TransactionIndex": 30,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1123000000"
+        },
+        "tx_json": {
+          "Account": "rsbfd5ZYWqy6XXf6hndPbRjDAzfmWc1CeQ",
+          "DeliverMax": "1123000000",
+          "Destination": "rLHzPsX6oXkzU2qL12kHCH8G8cnZv1rBJh",
+          "DestinationTag": 4062841961,
+          "Fee": "45",
+          "Flags": 2147483648,
+          "Sequence": 1811605,
+          "Signers": [
+            {
+              "Signer": {
+                "Account": "rnPnNQzRy2MFMiDQAEiVGX3PBanBk8so9Q",
+                "SigningPubKey": "03F9C66F28BECD6A35C07C07070C0784A2BC966EDFB297A2EABB77D35D0C874E86",
+                "TxnSignature": "30450221009F0DDC70935E6A48A31D7B2C13F7DB180D61993D8C50AE97B841D8014C017C780220789411C359E0EA6CC95F76E9F0A66D011E1F1B939DF1119472C328587A0049F8"
+              }
+            },
+            {
+              "Signer": {
+                "Account": "rBGT7g4R2YLww4rfw4FrY2fUHR3XRUccXn",
+                "SigningPubKey": "02BBB33A7DE8BF65BD1DAA0911AC36D30B43D3BE9F63BC1B6BCCF097631F0434DF",
+                "TxnSignature": "3045022100EDB30882EF47DC2BEE9037E40E3B8B74D2F28ABAE6E70FCB673AAA0438ADBAEA0220385D4B1C0F05B680551FD23A28E82F50A7579DACF93A8B96ED3EA00A939F3E57"
+              }
+            }
+          ],
+          "SigningPubKey": "",
+          "TransactionType": "Payment"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "D0E96910415C8D41A9ED31B3427C2E623A3E8C5C7929D62251F308C37461BD76",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "0",
+                  "Owner": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "RootIndex": "625124F968DCC1DEBB9EBE2C902DD6DE00945C218CC672DB067A8B30DC2F8542"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "625124F968DCC1DEBB9EBE2C902DD6DE00945C218CC672DB067A8B30DC2F8542",
+                "PreviousTxnID": "4568AA1ADD50857F0C0F03B1CD0CEBA003EB51F96C1304E7B5F8263FF60C09B0",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "63655556A26770DF6F709D28DFBF5C9DE7D9BDCE2D296F7AA681C2F998FA2B72",
+                "NewFields": {
+                  "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "BookDirectory": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B7FBAC2345ED4",
+                  "Sequence": 99192052,
+                  "TakerGets": "6299367",
+                  "TakerPays": {
+                    "currency": "434F524500000000000000000000000000000000",
+                    "issuer": "rcoreNywaoz2ZCQ8Lg2EbSLnGuRBmun6D",
+                    "value": "203.889397"
+                  }
+                }
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "BookDirectory": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B7F40D5F9C5DE",
+                  "BookNode": "0",
+                  "Flags": 0,
+                  "OwnerNode": "0",
+                  "PreviousTxnID": "4568AA1ADD50857F0C0F03B1CD0CEBA003EB51F96C1304E7B5F8263FF60C09B0",
+                  "PreviousTxnLgrSeq": 102059968,
+                  "Sequence": 99192051,
+                  "TakerGets": "6304967",
+                  "TakerPays": {
+                    "currency": "434F524500000000000000000000000000000000",
+                    "issuer": "rcoreNywaoz2ZCQ8Lg2EbSLnGuRBmun6D",
+                    "value": "204.037634"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "911E2F7EE737E8D0F593B6505EF56E7AFD88795AE396865CB994F190E296210A"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "Balance": "15032468249",
+                  "Flags": 0,
+                  "OwnerCount": 9,
+                  "Sequence": 99192053
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "9C1D8ABFBDC2F6A287CF320407BF8957B3CA5FE87C52C1EAD494E867A32ED9DB",
+                "PreviousFields": {
+                  "Balance": "15032468264",
+                  "Sequence": 99192052
+                },
+                "PreviousTxnID": "4568AA1ADD50857F0C0F03B1CD0CEBA003EB51F96C1304E7B5F8263FF60C09B0",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "500b7f40d5f9c5de",
+                  "Flags": 0,
+                  "PreviousTxnID": "4568AA1ADD50857F0C0F03B1CD0CEBA003EB51F96C1304E7B5F8263FF60C09B0",
+                  "PreviousTxnLgrSeq": 102059968,
+                  "RootIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B7F40D5F9C5DE",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "434F524500000000000000000000000000000000",
+                  "TakerPaysIssuer": "06C4F77E3CBA482FB688F8AA92DCA0A10A8FD774"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B7F40D5F9C5DE"
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B7FBAC2345ED4",
+                "NewFields": {
+                  "ExchangeRate": "500b7fbac2345ed4",
+                  "RootIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B7FBAC2345ED4",
+                  "TakerPaysCurrency": "434F524500000000000000000000000000000000",
+                  "TakerPaysIssuer": "06C4F77E3CBA482FB688F8AA92DCA0A10A8FD774"
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 16,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+          "Fee": "15",
+          "Flags": 0,
+          "LastLedgerSequence": 102059971,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "596445423847316D6F6F714F704765765A6F424C71",
+                "MemoType": "696E7465726E616C6F726465726964"
+              }
+            }
+          ],
+          "OfferSequence": 99192051,
+          "Sequence": 99192052,
+          "SigningPubKey": "025EBE8E351CAC5C641624238CD36A360631728177A5314566CC6BA0BAD4EF65FC",
+          "TakerGets": "6299367",
+          "TakerPays": {
+            "currency": "434F524500000000000000000000000000000000",
+            "issuer": "rcoreNywaoz2ZCQ8Lg2EbSLnGuRBmun6D",
+            "value": "203.889397"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "304402204540E1FB8B89991D331C5190521CE2F862C7EBE893C54B1A00F56227C584F5EF02202D30EFF1EE03AC4DB55A9B8C32EB7D04CF658FB50DAFE40B9755613C68100055"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "D897CF1EB1EC0C4CFD5879046A5264BD3DBCBA9E7C957BF67952C56CD2CB30E5",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "2BA209233ED933DE2B129146A348B1F0BDA15A353D88407D6B2E290F433BA7E1",
+                "NewFields": {
+                  "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "BookDirectory": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B851331244362",
+                  "Sequence": 99192053,
+                  "TakerGets": "2511538",
+                  "TakerPays": {
+                    "currency": "434F524500000000000000000000000000000000",
+                    "issuer": "rcoreNywaoz2ZCQ8Lg2EbSLnGuRBmun6D",
+                    "value": "81.43768"
+                  }
+                }
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "BookDirectory": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B83ED8C05B58B",
+                  "BookNode": "0",
+                  "Flags": 0,
+                  "OwnerNode": "0",
+                  "PreviousTxnID": "ABE9483BF70344CF302579EACF75FB3F225562E7F2E24CE6319112D685606B31",
+                  "PreviousTxnLgrSeq": 102059968,
+                  "Sequence": 99192050,
+                  "TakerGets": "2515473",
+                  "TakerPays": {
+                    "currency": "434F524500000000000000000000000000000000",
+                    "issuer": "rcoreNywaoz2ZCQ8Lg2EbSLnGuRBmun6D",
+                    "value": "81.533549"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "3804AB7104611C49A54CE98A787AD7B49C6723C8C1839604961496ED49143440"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "0",
+                  "Owner": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "RootIndex": "625124F968DCC1DEBB9EBE2C902DD6DE00945C218CC672DB067A8B30DC2F8542"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "625124F968DCC1DEBB9EBE2C902DD6DE00945C218CC672DB067A8B30DC2F8542",
+                "PreviousTxnID": "D0E96910415C8D41A9ED31B3427C2E623A3E8C5C7929D62251F308C37461BD76",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+                  "Balance": "15032468234",
+                  "Flags": 0,
+                  "OwnerCount": 9,
+                  "Sequence": 99192054
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "9C1D8ABFBDC2F6A287CF320407BF8957B3CA5FE87C52C1EAD494E867A32ED9DB",
+                "PreviousFields": {
+                  "Balance": "15032468249",
+                  "Sequence": 99192053
+                },
+                "PreviousTxnID": "D0E96910415C8D41A9ED31B3427C2E623A3E8C5C7929D62251F308C37461BD76",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "500b83ed8c05b58b",
+                  "Flags": 0,
+                  "PreviousTxnID": "ABE9483BF70344CF302579EACF75FB3F225562E7F2E24CE6319112D685606B31",
+                  "PreviousTxnLgrSeq": 102059968,
+                  "RootIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B83ED8C05B58B",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "434F524500000000000000000000000000000000",
+                  "TakerPaysIssuer": "06C4F77E3CBA482FB688F8AA92DCA0A10A8FD774"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B83ED8C05B58B"
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B851331244362",
+                "NewFields": {
+                  "ExchangeRate": "500b851331244362",
+                  "RootIndex": "B4DFE259D685BAE2D7B72ED8C3C7587FA959B5A565CEC95F500B851331244362",
+                  "TakerPaysCurrency": "434F524500000000000000000000000000000000",
+                  "TakerPaysIssuer": "06C4F77E3CBA482FB688F8AA92DCA0A10A8FD774"
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 17,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rE5rYEY8W4ZKzKUg3Q9by6cz33sRKWbADR",
+          "Fee": "15",
+          "Flags": 0,
+          "LastLedgerSequence": 102059971,
+          "Memos": [
+            {
+              "Memo": {
+                "MemoData": "443446364A4F6C5F30475F3141565A7777315A6847",
+                "MemoType": "696E7465726E616C6F726465726964"
+              }
+            }
+          ],
+          "OfferSequence": 99192050,
+          "Sequence": 99192053,
+          "SigningPubKey": "025EBE8E351CAC5C641624238CD36A360631728177A5314566CC6BA0BAD4EF65FC",
+          "TakerGets": "2511538",
+          "TakerPays": {
+            "currency": "434F524500000000000000000000000000000000",
+            "issuer": "rcoreNywaoz2ZCQ8Lg2EbSLnGuRBmun6D",
+            "value": "81.43768"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "3044022032A7081504BC5CB7DCE23BB7401BDA3B12FCDC84F2B97A6C2057A299206A089202204F36D002E98BD6C8A5BE828C2AB4D694B207C553BD0C55AD1C11D568A99FF586"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "DC2850D7FD2B742A74F4E9BF803D528802B17EE295DBF6C2B172051995BAD02F",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rWwFLxneERr8GwxuFGSJ6nurNa432HC2Z",
+                  "Balance": "9337088",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 101801994
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "472DF7AECBB4037D695B23F53CACF9A696456F0A920CB1B67D036A82717D51B3",
+                "PreviousFields": {
+                  "Balance": "9337200",
+                  "Sequence": 101801993
+                },
+                "PreviousTxnID": "828125FA672483A449BF47F4434DD9BD1CACC1B5ABBDD13C0C2AE376A47F7EB2",
+                "PreviousTxnLgrSeq": 102059948
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "51570461.71112049"
+                  },
+                  "Flags": 16842752,
+                  "HighLimit": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rBEARGUAsyu7tUw53rufQzFdWmJHpJEqFW",
+                    "value": "0"
+                  },
+                  "HighNode": "0",
+                  "LowLimit": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rwE86ARLXfyKYCVmFpk511ddYfs5Fh6Vcp",
+                    "value": "0"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "57E03627E79D637DB7F2A8CCDB71D1A0AEF46C0170B65F622BED3DA5443D0D7C",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "51570461.7832138"
+                  }
+                },
+                "PreviousTxnID": "EA712D3E64814E857C4C211722700B82CFBD21B7ED6BD8A2FB6054CD184C25E2",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "AMMID": "2B356A512080136CBB70A60B6A088C5C38E22A8597F88D64D945604B6809448A",
+                  "Account": "rwE86ARLXfyKYCVmFpk511ddYfs5Fh6Vcp",
+                  "Balance": "70851936476",
+                  "Flags": 26214400,
+                  "OwnerCount": 1,
+                  "Sequence": 86795595
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "A45FF2EFB0ABC62B26341E9B9DD819E54A428594C4C0F86AF3C998D84C305698",
+                "PreviousFields": {
+                  "Balance": "70851936376"
+                },
+                "PreviousTxnID": "EA712D3E64814E857C4C211722700B82CFBD21B7ED6BD8A2FB6054CD184C25E2",
+                "PreviousTxnLgrSeq": 102059968
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Balance": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "1251.34701890377"
+                  },
+                  "Flags": 1114112,
+                  "HighLimit": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rBEARGUAsyu7tUw53rufQzFdWmJHpJEqFW",
+                    "value": "0"
+                  },
+                  "HighNode": "54e",
+                  "LowLimit": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rWwFLxneERr8GwxuFGSJ6nurNa432HC2Z",
+                    "value": "1000000000000000e-4"
+                  },
+                  "LowNode": "0"
+                },
+                "LedgerEntryType": "RippleState",
+                "LedgerIndex": "DA088D3BDCE88BFC9C4FAC975EAB7F1D329525956360505B08F919C9BD89C980",
+                "PreviousFields": {
+                  "Balance": {
+                    "currency": "4245415200000000000000000000000000000000",
+                    "issuer": "rrrrrrrrrrrrrrrrrrrrBZbvji",
+                    "value": "1251.27492559377"
+                  }
+                },
+                "PreviousTxnID": "828125FA672483A449BF47F4434DD9BD1CACC1B5ABBDD13C0C2AE376A47F7EB2",
+                "PreviousTxnLgrSeq": 102059948
+              }
+            }
+          ],
+          "DeliveredAmount": {
+            "currency": "4245415200000000000000000000000000000000",
+            "issuer": "rBEARGUAsyu7tUw53rufQzFdWmJHpJEqFW",
+            "value": "0.07209331"
+          },
+          "TransactionIndex": 27,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": {
+            "currency": "4245415200000000000000000000000000000000",
+            "issuer": "rBEARGUAsyu7tUw53rufQzFdWmJHpJEqFW",
+            "value": "0.07209331"
+          }
+        },
+        "tx_json": {
+          "Account": "rWwFLxneERr8GwxuFGSJ6nurNa432HC2Z",
+          "DeliverMax": {
+            "currency": "4245415200000000000000000000000000000000",
+            "issuer": "rBEARGUAsyu7tUw53rufQzFdWmJHpJEqFW",
+            "value": "0.072567883046189"
+          },
+          "DeliverMin": {
+            "currency": "4245415200000000000000000000000000000000",
+            "issuer": "rBEARGUAsyu7tUw53rufQzFdWmJHpJEqFW",
+            "value": "0.06893948889388"
+          },
+          "Destination": "rWwFLxneERr8GwxuFGSJ6nurNa432HC2Z",
+          "Fee": "12",
+          "Flags": 131072,
+          "LastLedgerSequence": 102059988,
+          "SendMax": "100",
+          "Sequence": 101801993,
+          "SigningPubKey": "EDAB6258DD9EDBA1EE8B4180ABCEA36133DF3DC8D1DA403A32FCBC3E47B29591E5",
+          "TransactionType": "Payment",
+          "TxnSignature": "9FED9E8A96A5D6CA2E60224DD3688D380549CBF31D405028742FFBE4F6BB63A2332336ED5EAD48FF928C40679ABF7ADE350F329F5B68C862E841CB406CB9D405"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "E60C9BD893E825E425FF6B19749300020A04F5CCF1AF155F55A419D1BB16CE83",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKnp6Gg9w1EyHgLY6c7GdeixdxCct846tu",
+                  "Balance": "27516252",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 97798372
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "B52A42DE6C9B28506DA49968ED52857445608D001E6F4FDB209C9F193B5F0AE0",
+                "PreviousFields": {
+                  "Balance": "27516264",
+                  "Sequence": 97798371
+                },
+                "PreviousTxnID": "7A7623B2C2655F327707225080ABB51A3DCE7E58B6DB124DFD486660D828491E",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+                  "Balance": "1486881",
+                  "Flags": 0,
+                  "OwnerCount": 1,
+                  "Sequence": 102079571
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "D1FAC5A9C2D5CFBF03D654A102D9A337CD4A6E2C859220E0E44CEFFEEA49E63E",
+                "PreviousFields": {
+                  "Balance": "1486880"
+                },
+                "PreviousTxnID": "7A7623B2C2655F327707225080ABB51A3DCE7E58B6DB124DFD486660D828491E",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 1,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rKnp6Gg9w1EyHgLY6c7GdeixdxCct846tu",
+          "DeliverMax": "1",
+          "Destination": "rKXGDEScX2wrZvPeqZkKnndVASuGVaJSZq",
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 97798371,
+          "SigningPubKey": "ED19E643FA664809285ABDB9BDF17635CE94C77642E5CD1FF978F73CDD04BD1069",
+          "TransactionType": "Payment",
+          "TxnSignature": "9657296D5E9B6224D70B6E6BD9F9F700C34A9745485D4284B59F36D22D133722040C23996DD4365AAE56BE62675BF85C2A80C4C2E7AC5ADA2022081965DDDC0B"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "EA0F8EEA2010B1E3334D165271CFA52C0C823F9F27B11E803B60551A33A52212",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "ExchangeRate": "4f20ed3267c74000",
+                  "Flags": 0,
+                  "PreviousTxnID": "36D0DF8E56E9062B93A30F8240922C4F06077B87381E2E786CCFCE64BBBFB116",
+                  "PreviousTxnLgrSeq": 102059969,
+                  "RootIndex": "02BAAC1E67C1CE0E96F0FA2E8061020536CEDD043FEB0FF54F20ED3267C74000",
+                  "TakerGetsCurrency": "0000000000000000000000000000000000000000",
+                  "TakerGetsIssuer": "0000000000000000000000000000000000000000",
+                  "TakerPaysCurrency": "000000000000000000000000434E590000000000",
+                  "TakerPaysIssuer": "CED6E99370D5C00EF4EBF72567DA99F5661BFB3A"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "02BAAC1E67C1CE0E96F0FA2E8061020536CEDD043FEB0FF54F20ED3267C74000"
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "02BAAC1E67C1CE0E96F0FA2E8061020536CEDD043FEB0FF54F20F0764473FC00",
+                "NewFields": {
+                  "ExchangeRate": "4f20f0764473fc00",
+                  "RootIndex": "02BAAC1E67C1CE0E96F0FA2E8061020536CEDD043FEB0FF54F20F0764473FC00",
+                  "TakerPaysCurrency": "000000000000000000000000434E590000000000",
+                  "TakerPaysIssuer": "CED6E99370D5C00EF4EBF72567DA99F5661BFB3A"
+                }
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rhhh49pFH96roGyuC4E5P4CHaNjS1k8gzM",
+                  "Balance": "7958656630",
+                  "Flags": 0,
+                  "OwnerCount": 2,
+                  "Sequence": 32914586
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "1DECD9844E95FFBA273F1B94BA0BF2564DDF69F2804497A6D7837B52050174A2",
+                "PreviousFields": {
+                  "Balance": "7958656640",
+                  "Sequence": 32914585
+                },
+                "PreviousTxnID": "36D0DF8E56E9062B93A30F8240922C4F06077B87381E2E786CCFCE64BBBFB116",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "DeletedNode": {
+                "FinalFields": {
+                  "Account": "rhhh49pFH96roGyuC4E5P4CHaNjS1k8gzM",
+                  "BookDirectory": "02BAAC1E67C1CE0E96F0FA2E8061020536CEDD043FEB0FF54F20ED3267C74000",
+                  "BookNode": "0",
+                  "Flags": 0,
+                  "OwnerNode": "0",
+                  "PreviousTxnID": "36D0DF8E56E9062B93A30F8240922C4F06077B87381E2E786CCFCE64BBBFB116",
+                  "PreviousTxnLgrSeq": 102059969,
+                  "Sequence": 32914584,
+                  "TakerGets": "7858656650",
+                  "TakerPays": {
+                    "currency": "CNY",
+                    "issuer": "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y",
+                    "value": "72834.0298322"
+                  }
+                },
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "26495D996894B8EE663F82EA4D57EC95295568D0FC69F737788E4D58F52A44BA"
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Flags": 0,
+                  "IndexNext": "0",
+                  "IndexPrevious": "0",
+                  "Owner": "rhhh49pFH96roGyuC4E5P4CHaNjS1k8gzM",
+                  "RootIndex": "47FAF5D102D8CE655574F440CDB97AC67C5A11068BB3759E87C2B9745EE94548"
+                },
+                "LedgerEntryType": "DirectoryNode",
+                "LedgerIndex": "47FAF5D102D8CE655574F440CDB97AC67C5A11068BB3759E87C2B9745EE94548",
+                "PreviousTxnID": "36D0DF8E56E9062B93A30F8240922C4F06077B87381E2E786CCFCE64BBBFB116",
+                "PreviousTxnLgrSeq": 102059969
+              }
+            },
+            {
+              "CreatedNode": {
+                "LedgerEntryType": "Offer",
+                "LedgerIndex": "DC9B5A99C2737B26A73DD82DFAF9E1D746B18AE8D99B82DEB4C682EE311D6B7E",
+                "NewFields": {
+                  "Account": "rhhh49pFH96roGyuC4E5P4CHaNjS1k8gzM",
+                  "BookDirectory": "02BAAC1E67C1CE0E96F0FA2E8061020536CEDD043FEB0FF54F20F0764473FC00",
+                  "Sequence": 32914585,
+                  "TakerGets": "7858656640",
+                  "TakerPays": {
+                    "currency": "CNY",
+                    "issuer": "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y",
+                    "value": "72862.2423168576"
+                  }
+                }
+              }
+            }
+          ],
+          "TransactionIndex": 37,
+          "TransactionResult": "tesSUCCESS"
+        },
+        "tx_json": {
+          "Account": "rhhh49pFH96roGyuC4E5P4CHaNjS1k8gzM",
+          "Fee": "10",
+          "Flags": 0,
+          "LastLedgerSequence": 102059973,
+          "OfferSequence": 32914584,
+          "Sequence": 32914585,
+          "SigningPubKey": "03B51A3EDF70E4098DA7FB053A01C5A6A0A163A30ED1445F14F87C7C3295FCB3BE",
+          "TakerGets": "7858656640",
+          "TakerPays": {
+            "currency": "CNY",
+            "issuer": "rKiCet8SdvWxPXnAgYarFUXMh1zCPz432Y",
+            "value": "72862.2423168576"
+          },
+          "TransactionType": "OfferCreate",
+          "TxnSignature": "30440220565DF3C0569B92423B261C82EBCE12AC1A7EEED47A86E58B5B75F66A724EC27E0220219DE65B285E7D262721173374942569343CEB5C18D8F28485E36973E169FFE9"
+        },
+        "validated": true
+      },
+      {
+        "close_time_iso": "2026-02-06T07:59:31Z",
+        "hash": "F630EF62A0F7664455CE8CD93FCC366D668C929AD6AA9082BAC352A1B29B985C",
+        "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+        "ledger_index": 102059970,
+        "meta": {
+          "AffectedNodes": [
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rpVk9yW6tjnLHvpLCbjRwmRZ1yQNBsURZx",
+                  "Balance": "71680813967",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 81338129
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "56549E301176B71E9274E5EF1163CAA7222D0A1C4E9B92F5B516FC9A23BAE7A7",
+                "PreviousFields": {
+                  "Balance": "71680813966"
+                },
+                "PreviousTxnID": "88113E26C8B1F2D1FB8AF27BF24C43AC3832A3C012AFD2F78AB1D6EE55FC08CE",
+                "PreviousTxnLgrSeq": 102059965
+              }
+            },
+            {
+              "ModifiedNode": {
+                "FinalFields": {
+                  "Account": "rGBpbVC11etyeGpJCAPrfS1of7SrEM2Q2c",
+                  "Balance": "676368782",
+                  "Flags": 0,
+                  "OwnerCount": 0,
+                  "Sequence": 97738673
+                },
+                "LedgerEntryType": "AccountRoot",
+                "LedgerIndex": "605D83E0C821373201428CA41691FFA2DD22ED9159574C71A96D14710401E58D",
+                "PreviousFields": {
+                  "Balance": "676368794",
+                  "Sequence": 97738672
+                },
+                "PreviousTxnID": "17ECA7C8911866A3E1F463E95C23CE1265B8080CE8E85A6312A57B8DECED12BC",
+                "PreviousTxnLgrSeq": 102059970
+              }
+            }
+          ],
+          "TransactionIndex": 15,
+          "TransactionResult": "tesSUCCESS",
+          "delivered_amount": "1"
+        },
+        "tx_json": {
+          "Account": "rGBpbVC11etyeGpJCAPrfS1of7SrEM2Q2c",
+          "DeliverMax": "1",
+          "Destination": "rpVk9yW6tjnLHvpLCbjRwmRZ1yQNBsURZx",
+          "DestinationTag": 847952,
+          "Fee": "11",
+          "Flags": 0,
+          "LastLedgerSequence": 102060069,
+          "Sequence": 97738672,
+          "SigningPubKey": "EDC9744D12A30F4EEEC8B9D3A608EDC08C7D855A8EB484DDC943C371B39791F05D",
+          "TransactionType": "Payment",
+          "TxnSignature": "4FF20F0FFCE466907130DA5387A5E4B817D01689CC9E388A5BED23D0136EE2796D2C9CD2E7E3568B13395E357AE2E1BDAEA05557394E74455FF1176C3BF46301"
+        },
+        "validated": true
+      }
+    ]
+  },
+  "ledger_hash": "56E4BF665776242D2E47E5C783661A0FC0F7F8A97CF09FDE09525BAD2860AE7E",
+  "ledger_index": 102059970,
+  "status": "success",
+  "validated": true
+}
